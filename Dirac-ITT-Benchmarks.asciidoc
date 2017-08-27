@@ -117,17 +117,6 @@ performance on modern systems we have benchmarked recently.
 
 * Intel Knights Landing + Intel Omnipath. 
 
-Mellanox EDR and Aries interconnects are believed to work with similar instructions but may require
-fewer communications threads.
-
-* Intel Skylake (single dual socket node) 
-* AMD EPYC (single dual socket node) 
-* Intel Broadwell/Haswell
-
-Compilation for ARM NEON fpu vector nodes is supported.
-
-* ARM Neon
-
 Suggested configurations and single node results: 
 
 ## Intel Knights landing 7230 CPU, dual rail Omnipath interconnect,  Intel ICPC 17.0.4
