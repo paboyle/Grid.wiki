@@ -384,6 +384,8 @@ Where omp_bind.sh does the following:
     echo GOMP_CUP_AFFINITY $GOMP_CPU_AFFINITY
     $@
 
+Since the cacheblocking that was optimal is non default behaviour, the blocking in Benchmark_ITT.cc must be modified prior to compiling.
+
 * Results: Expected AMD EPYC 7601 dual socket (single prec, single node 32+32 cores) with NUMA MPI: 
 
     Average mflops/s per call per node (full): 420235 : 4d vec 
