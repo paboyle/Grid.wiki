@@ -54,6 +54,7 @@ below.
 # NUMA related options.
 
 In a system with multiple sockets or NUMA domains we find that using 
+
 * One MPI rank per NUMA domain works best
 * Use OpenMP within each NUMA domain and bind these threads to each NUMA domain.
 * Use MPI3 comms so that between NUMA domains on the same node
