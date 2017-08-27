@@ -12,17 +12,32 @@ It should be run on
 
 1. Single node run
 2. 128 node run
-3. Optionally 2,4,8,16,32 and 64 node runs.
+3. (Optionally 2,4,8,16,32 and 64 node runs.)
 
 The code is Hybrid OpenMP + MPI with NUMA socket aware optimisations. The relevant options can make big
 changes to delivered performance.
 
 Log files should be collected after compile, run and threading parameters and compile options are optimised.
 
-Some example configurations, invocation commands, and expected results are given, 
-but will vary from system system and compiler to compiler. They are given as a guidance to
-best currently known approaches, but vendors can run whatever configuration and invocation gives
-best performance.
+Some example configurations, invocation commands, and expected results are given.
+
+ 
+The best options will vary from system system and compiler to compiler. Our guidance documents
+best currently known approaches, but you will have to tweak and run whatever configuration 
+and invocation gives best performance.
+
+Information (compile instructions and our own results) is provided for
+
+. Intel Knights Landing processors, with Intel Omnipath interconnect
+. Intel Skylake processors, single node, dual socket
+. AMD EPYC processors, single node, dual socket
+. Compile instructions for ARM Neon nodes. We have not benchmarked specific nodes
+
+The benchmark uses two strategies, overlapping communication and computation and performing communication then computation sequentially. The best result is taken.
+
+Advice for Intel Omnipath interconnect will probably carry over to Mellanox EDR, HDR and Cray Aries interconnects.
+However, other interconnects may not require to devote as many threads to communication as is recommended for OPA
+below.
 
 * For best performance with Intel Omnipath interconnects it is essential that 512 huge 2MB pages be preallocated by the system administrator using 
 
