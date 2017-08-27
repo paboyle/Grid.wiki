@@ -1,5 +1,7 @@
 # Benchmark_ITT
 
+Build instructions for Grid are available at https://github.com/paboyle/Grid
+
 The key Grid benchmark is located in branch:
 
 `release/dirac-ITT`
@@ -295,6 +297,16 @@ The following configuration is recommended for the Intel Skylake platform:
              --enable-mkl             \
              CXX=mpiicpc
 
+In some cases AVX2 will perform better than AVX512
+
+
+    ../configure --enable-precision=single\
+             --enable-simd=AVX2     \
+             --enable-comms=mpi3      \
+             --enable-mkl             \
+             CXX=mpiicpc
+
+
 The MKL flag enables use of BLAS and FFTW from the Intel Math Kernels Library.
 
 If you are working on a Cray machine that does not use the `mpiicpc` wrapper, please use:
@@ -404,3 +416,18 @@ Results:
 Two STREAMS read bandwidth exceeded 290GB/s using Benchmark_memory_bandwidth.
 
 * Performance was somewhat brittle, with the above NUMA optimisation required to obtain good performance
+
+
+## Intel Haswell and Broadwell platforms
+
+
+The following configuration is recommended for the Intel Haswell platform:
+
+``` bash
+../configure --enable-precision=double\
+             --enable-simd=AVX2       \
+             --enable-comms=mpi3-auto \
+             --enable-mkl             \
+             CXX=icpc MPICXX=mpiicpc
+```
+The MKL flag enables use of BLAS and FFTW from the Intel Math Kernels Library.
