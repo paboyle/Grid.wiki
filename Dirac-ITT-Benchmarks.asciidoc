@@ -188,7 +188,7 @@ Results: (Key section of output (at end) for multinode runs)
       ==================================================================================
 
 
-* AMD EPYC processors
+# AMD EPYC processors
 
 We have not run the Benchmark_ITT programme on EPYC, as we do not have continuous access to nodes.
 However we have run the similar Benchmark_memory_bandwidth and Benchmark_dwf codes on a single dual EPYC node.
@@ -269,4 +269,4 @@ Results:
  
 Two STREAMS read bandwidth exceeded 290GB/s using Benchmark_memory_bandwidth.
 
-* Performance was very brittle, with NUMA options required to obtain good performance
+* Performance was somewhat brittle, with the above NUMA optimisation required to obtain good performance
