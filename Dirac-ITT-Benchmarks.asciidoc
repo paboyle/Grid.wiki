@@ -418,7 +418,8 @@ Two STREAMS read bandwidth exceeded 290GB/s using Benchmark_memory_bandwidth.
 * Performance was somewhat brittle, with the above NUMA optimisation required to obtain good performance
 
 
-## Intel Haswell and Broadwell platforms
+
+# Intel Haswell and Broadwell
 
 
 The following configuration is recommended for the Intel Haswell platform:
