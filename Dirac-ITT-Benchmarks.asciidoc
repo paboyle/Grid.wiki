@@ -35,6 +35,15 @@ Information (compile instructions and our own results) is provided for
 
 The benchmark uses two strategies, overlapping communication and computation and performing communication then computation sequentially. The best result is taken.
 
+# Network interface options.
+
+We used hybrid OpenMP and MPI. We recommend one MPI rank per NUMA domain in a multi-socket
+or multi-die context. We recommend compiling with mpi3 or mpit comms targets, using the 
+
+   --comms-threads <N>
+
+to control how many threads try to enter MPI concurrently.
+
 Advice for Intel Omnipath interconnect will probably carry over to Mellanox EDR, HDR and Cray Aries interconnects.
 However, other interconnects may not require to devote as many threads to communication as is recommended for OPA
 below.
