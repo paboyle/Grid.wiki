@@ -284,10 +284,7 @@ At least so far the above data suggests that the second rail does not deliver mu
 application performance despite substantial effort to exploit this.
 
 
-# AMD EPYC processors
-
-
-# Intel Skylake processor
+# Intel Skylake processor
 
 
 The following configuration is recommended for the Intel Skylake platform:
