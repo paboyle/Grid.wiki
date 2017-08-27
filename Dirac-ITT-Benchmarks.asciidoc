@@ -20,7 +20,7 @@ but will vary from system system and compiler to compiler. They are given as a g
 best currently known approaches, but vendors can run whatever configuration and invocation gives
 best performance.
 
-## Intel Knights landing 7230 CPU, Intel ICPC 17.0.4, dual rail Omnipath interconnect
+## Intel Knights landing 7230 CPU, Intel ICPC 17.0.4, single node
 
 Configured
 
@@ -112,9 +112,7 @@ Key section of output (at end) for multinode runs.
 
 Suggested configurations and single node results: 
 
-## Intel Knights landing CPU
-
-* * Use Intel ICPC 17.0.4
+## Intel Knights landing 7230 CPU, dual rail Omnipath interconnect,  Intel ICPC 17.0.4
 
 `../configure --enable-simd=KNL --enable-precision=single --enable-comms=mpit CXX=mpiicpc `
 
@@ -128,9 +126,17 @@ Example run on 16 nodes
 
 or 
 
+    # either 8 comms cores; 1 HT +   (1 or 2)HT x 54 cores = (62 or  116) threads
+    # empirically, leave a tile free for O/S, daemons etc...
+    # export OMP_NUM_THREADS=116
+    export I_MPI_THREAD_SPLIT=1
+    export I_MPI_THREAD_RUNTIME=openmp
+    export PSM2_MULTI_EP=1
+    export I_MPI_FABRICS=ofi
+    export I_MPI_THREAD_MAX=8
+    export I_MPI_PIN_DOMAIN=256
     export MPI=2.2.2.2
     export NODES=16
-    # export OMP_NUM_THREADS=116
     export OMP_NUM_THREADS=62
     export KMP_AFFINITY=explicit,proclist=[0,1,2,3,4,5,6,7,8-61,72-125]
     mpirun  -np $NODES -ppn 1 ./Benchmark_ITT --mpi $MPI --comms-threads 8 --shm 1024 --shm-hugepages 
