@@ -21,7 +21,6 @@ Log files should be collected after compile, run and threading parameters and co
 
 Some example configurations, invocation commands, and expected results are given.
 
- 
 The best options will vary from system system and compiler to compiler. Our guidance documents
 best currently known approaches, but you will have to tweak and run whatever configuration 
 and invocation gives best performance.
@@ -51,6 +50,20 @@ below.
 * For best performance with Intel Omnipath interconnects it is essential that 512 huge 2MB pages be preallocated by the system administrator using 
 
     echo 20 > /proc/sys/vm/nr_hugepages
+
+# NUMA related options.
+
+In a system with multiple sockets or NUMA domains we find that using 
+* One MPI rank per NUMA domain works best
+* Use OpenMP within each NUMA domain and bind these threads to each NUMA domain.
+* Use MPI3 comms so that between NUMA domains on the same node
+
+    --enable-comms=mpi3 
+
+shared memory is used for intranode comms. You will need a sysadmin to set up a Unix group to use huge
+pages for this region.
+
+* MPI will be used only for the intranode communications.
 
 ## Intel Knights landing 7230 CPU, Intel ICPC 17.0.4, single node
 
