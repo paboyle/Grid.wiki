@@ -31,6 +31,7 @@ Information (compile instructions and our own results) is provided for
 . Intel Skylake processors, single node, dual socket
 . AMD EPYC processors, single node, dual socket
 . Compile instructions for ARM Neon nodes. We have not benchmarked specific nodes
+. Other processor technologies will need to use the "generic" vectorisation target
 
 The benchmark uses two strategies, overlapping communication and computation and performing communication then computation sequentially. The best result is taken.
 
@@ -210,6 +211,42 @@ Results: (Key section of output (at end) for multinode runs)
       ==================================================================================
       ==================================================================================
 
+# Intel Skylake processor
+
+The following configuration is recommended for the Intel Skylake platform:
+
+    ../configure --enable-precision=single\
+             --enable-simd=AVX512     \
+             --enable-comms=mpi3      \
+             --enable-mkl             \
+             CXX=mpiicpc
+
+The MKL flag enables use of BLAS and FFTW from the Intel Math Kernels Library.
+
+If you are working on a Cray machine that does not use the `mpiicpc` wrapper, please use:
+
+    ../configure --enable-precision=single\
+             --enable-simd=AVX512     \
+             --enable-comms=mpi3      \
+             --enable-mkl             \
+             CXX=CC CC=cc
+
+Since Dual socket nodes are commonplace, we recommend MPI-3 as the default with the use of 
+one rank per socket. If using the Intel MPI library, threads should be pinned to NUMA domains using
+
+        export I_MPI_PIN=1
+
+This is the default. 
+
+* Expected Skylake Gold 6148 dual socket (single prec, single node 20+20 cores) performance using NUMA MPI mapping): 
+
+    mpirun -n 2 benchmarks/Benchmark_dwf --grid 16.16.16.16 --mpi 2.1.1.1 --cacheblocking 2.2.2.2 --dslash-asm --shm 1024 --threads 18 
+
+     Average mflops/s per call per node (full):  498739 : 4d vec
+     Average mflops/s per call per node (full):  457786 : 4d vec, fp16 comms  
+     Average mflops/s per call per node (full):  572645 : 5d vec
+     Average mflops/s per call per node (full):  721206 : 5d vec, red black 
+     Average mflops/s per call per node (full):  634542 : 4d vec, red black
 
 # AMD EPYC processors
 
@@ -228,7 +265,7 @@ The best advice we have is as follows.
 * Configuration:
 
 ``` bash
-../configure --enable-precision=double\
+../configure --enable-precision=single\
              --enable-simd=AVX2       \
              --enable-comms=mpi3 \
              CXX=mpicxx 
