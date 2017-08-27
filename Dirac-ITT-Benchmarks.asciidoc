@@ -193,10 +193,6 @@ Results: (Key section of output (at end) for multinode runs)
 We have not run the Benchmark_ITT programme on EPYC, as we do not have continuous access to nodes.
 However we have run the similar Benchmark_memory_bandwidth and Benchmark_dwf codes on a single dual EPYC node.
 
-The best advice we have is as follows.
-
-# Build setup for AMD EPYC / RYZEN
-
 The AMD EPYC is a multichip module comprising 32 cores spread over four distinct chips each with 8 cores.
 So, even with a single socket node there is a quad-chip module. Dual socket nodes with 64 cores total
 are common. Each chip within the module exposes a separate NUMA domain.
@@ -204,7 +200,9 @@ There are four NUMA domains per socket and we recommend one MPI rank per NUMA do
 MPI-3 is recommended with the use of four ranks per socket,
 and 8 threads per rank. 
 
-The following configuration is recommended for the AMD EPYC platform.
+The best advice we have is as follows.
+
+* Configuration:
 
 ``` bash
 ../configure --enable-precision=double\
@@ -213,20 +211,15 @@ The following configuration is recommended for the AMD EPYC platform.
              CXX=mpicxx 
 ```
 
-If gmp and mpfr are NOT in standard places (/usr/) these flags may be needed:
-``` bash
-               --with-gmp=<path>        \
-               --with-mpfr=<path>       \
-```
-where `<path>` is the UNIX prefix where GMP and MPFR are installed. 
+* Invocation:
 
-Using MPICH and g++ v4.9.2, best performance can be obtained using explicit GOMP_CPU_AFFINITY flags for each MPI rank.
-This can be done by invoking MPI on a wrapper script omp_bind.sh to handle this. 
+Using MPICH and g++ v4.9.2, best performance can be obtained using explicit GOMP_CPU_AFFINITY flags for each MPI rank. This can be done by invoking MPI on a wrapper script omp_bind.sh to handle this. 
 
 It is recommended to run 8 MPI ranks on a single dual socket AMD EPYC, with 8 threads per rank using MPI3 and
 shared memory to communicate within this node:
 
-mpirun -np 8 ./omp_bind.sh ./Benchmark_dwf --mpi 2.2.2.1 --dslash-unroll --threads 8 --grid 16.16.16.16 --cacheblocking 4.4.4.4 
+    mpirun -np 8 ./omp_bind.sh ./Benchmark_dwf --mpi 2.2.2.1 --dslash-unroll --threads 8 --grid 16.16.16.16 --cacheblocking 4.4.4.4 
+
 
 Where omp_bind.sh does the following:
 
@@ -245,12 +238,35 @@ Where omp_bind.sh does the following:
     echo GOMP_CUP_AFFINITY $GOMP_CPU_AFFINITY
     $@
 
-Results: Expected AMD EPYC 7601 dual socket (single prec, single node 32+32 cores) with NUMA MPI: 
-
-    mpirun  -np 8 ./omp_bind.sh ./Benchmark_dwf --threads 8 --mpi 2.2.2.1 --dslash-unroll --grid 16.16.16.16 --cacheblocking 4.4.4.4
+* Results: Expected AMD EPYC 7601 dual socket (single prec, single node 32+32 cores) with NUMA MPI: 
 
     Average mflops/s per call per node (full): 420235 : 4d vec 
     Average mflops/s per call per node (full): 437617 : 4d vec, fp16 comms
     Average mflops/s per call per node (full): 522988 : 5d vec
     Average mflops/s per call per node (full): 588984 : 5d vec, red black
     Average mflops/s per call per node (full): 508423 : 4d vec, red black
+
+Memory test:
+
+    mpirun -np  8 ./omp_bind.sh ./Benchmark_memory_bandwidth --threads 8 --mpi 1.2.2.2 
+
+Results:
+
+    ====================================================================================================
+      L  		bytes			GB/s		Gflop/s		 seconds
+    ----------------------------------------------------------
+    8		3.15e+06   		516		86.1		0.158
+    16		5.03e+07   		886		148		0.0921
+    24		2.55e+08   		332		55.3		0.246
+    32		8.05e+08   		254		42.3		0.321
+    40		1.97e+09   		254		42.3		0.317
+    48		4.08e+09   		254		42.3		0.321
+    56		7.55e+09   		255		42.5		0.297
+    64		1.29e+10   		254		42.3		0.304
+    72		2.06e+10   		254		42.4		0.244
+    80		3.15e+10   		255		42.5		0.247
+    88 		4.61e+10   		254		42.4		0.181
+ 
+Two STREAMS read bandwidth exceeded 290GB/s using Benchmark_memory_bandwidth.
+
+* Performance was very brittle, with NUMA options required to obtain good performance
