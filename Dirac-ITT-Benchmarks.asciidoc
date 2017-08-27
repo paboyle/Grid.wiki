@@ -439,5 +439,6 @@ The MKL flag enables use of BLAS and FFTW from the Intel Math Kernels Library.
 
 These nodes are in principle supported courtesy of work by  Nils Meyer and Guido Cossu.
 
-ARM is part of our TeamCity continuous integration structure, and so guaranteed to work, but performance
-results are absent.
+ARM is part of our TeamCity continuous integration structure, thanks to assistance and cycle provisioning by the
+University of Regensburg. The code is thus expected to work on multi-core ARM servers, but performance
+results are presently absent.
