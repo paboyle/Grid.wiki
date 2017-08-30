@@ -324,15 +324,46 @@ one rank per socket. If using the Intel MPI library, threads should be pinned to
 
 This is the default. 
 
-* Expected Skylake Gold 6148 dual socket (single prec, single node 20+20 cores) performance using NUMA MPI mapping): 
+* Expected Skylake Platinum 8170 dual socket (single prec, single node 26+26 cores) performance using NUMA MPI mapping): 
 
-    mpirun -n 2 benchmarks/Benchmark_dwf --grid 16.16.16.16 --mpi 2.1.1.1 --cacheblocking 2.2.2.2 --dslash-asm --shm 1024 --threads 18 
+export KMP_HW_SUBSET=48c1t
+mpirun -n 2 benchmarks/Benchmark_ITT --mpi 2.1.1.1 --shm 1024  
 
-     Average mflops/s per call per node (full):  498739 : 4d vec
-     Average mflops/s per call per node (full):  457786 : 4d vec, fp16 comms  
-     Average mflops/s per call per node (full):  572645 : 5d vec
-     Average mflops/s per call per node (full):  721206 : 5d vec, red black 
-     Average mflops/s per call per node (full):  634542 : 4d vec, red black
+ ==================================================================================
+  Memory benchmark 
+ ==================================================================================
+ ==================================================================================
+ = Benchmarking a*x + y bandwidth
+ ==================================================================================
+   L  		bytes			GB/s		Gflop/s		 seconds		GB/s / node
+ ----------------------------------------------------------
+ 8		786432.000   		86.924		14.487		1.173		86.924
+ 12		3981312.000   		268.574		44.762		0.379		268.574
+ 16		12582912.000   		376.029		62.672		0.271		376.029
+ 20		30720000.000   		330.720		55.120		0.308		330.720
+ 24		63700992.000   		384.694		64.116		0.265		384.694
+ 28		118013952.000   		389.749		64.958		0.261		389.749
+ 32		201326592.000   		263.108		43.851		0.387		263.108
+ 36		322486272.000   		247.029		41.172		0.413		247.029
+ 40		491520000.000   		228.836		38.139		0.445		228.836
+ 44		719634432.000   		217.325		36.221		0.467		217.325
+ 48		1019215872.000   		211.450		35.242		0.482		211.450
+ ==================================================================================
+  Per Node Summary table Ls=16
+ ==================================================================================
+  L 		 Wilson		 DWF4  		 DWF5 
+ 8 		 120793.084 	 661006.094 	 606747.933
+ 12 		 436396.981 	 896169.271 	 833171.916
+ 16 		 759287.473 	 980449.360 	 941381.756
+ 24 		 558486.691 	 520478.501 	 641010.858
+ ==================================================================================
+ ==================================================================================
+  Comparison point result: 980449.360
+ ==================================================================================
+
+Like KNL, Skylake nodes using OPA in multimode simulation appear to require hugepages
+to be reserved by the system administrator in order to obtain best performance. We have
+not been able to access a Skylake system with huge pages reserved.
 
 # AMD EPYC processors
 
