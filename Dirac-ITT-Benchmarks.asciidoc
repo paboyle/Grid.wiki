@@ -361,8 +361,8 @@ mpirun -n 2 benchmarks/Benchmark_ITT --mpi 2.1.1.1 --shm 1024
   Comparison point result: 980449.360
  ==================================================================================
 
-Like KNL, Skylake nodes using OPA in multimode simulation appear to require hugepages
-to be reserved by the system administrator in order to obtain best performance. We have
+Like KNL, Skylake nodes using OPA in multinode simulation appears to require hugepages
+to be reserved by the system administrator in order to obtain best performance from OPA. We have
 not been able to access a Skylake system with huge pages reserved.
 
 # AMD EPYC processors
