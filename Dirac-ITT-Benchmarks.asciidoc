@@ -283,11 +283,12 @@ application performance despite substantial effort to exploit this.
 
 # Interpretation of results
 
-There are three metrics that feed forward into the scoring. 
-The large packet bandwidth is 17.8 +/- 0.1 GB/s
-The code execution metric was 199
-The performance robustness measure was 0.606  (worst case / best case ratio on 16^4).
+There are three metrics that we can extract. 
 
+- The memory bandwidth we obtain is 385 GB/s
+- The large packet bandwidth is 17.8 +/- 0.1 GB/s
+- The code execution metric was 199
+- The performance robustness measure was 0.606  (worst case / best case ratio on 16^4).
 
 # Intel Skylake processor
 
