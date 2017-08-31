@@ -54,23 +54,18 @@ comms targets, using the (runtime) command line option:
 
 to control how many threads try to enter MPI concurrently.
 
-A globals comms buffer is allocated with either MMAP or SHMGET. It's size (MB) is controlled at runtime via a command line argument
-
-    --shm=1024
-
-If 
+A globals comms buffer is allocated with either MMAP (default) or SHMGET (--enable-comms=mpi3). If 
 
     --shm-hugepages
 
-is specified than the software requests Linux 2MB huge pages. This requires system administrator assistance.
+is specified than the software requests that Linux provide 2MB huge pages. 
+This requires system administrator assistance to preserve and (mip3) enable the user to map these pages.
 
-Advice for Intel Omnipath interconnect will probably carry over to Mellanox EDR, HDR and Cray Aries interconnects.
-However, other interconnects may not require to devote as many threads to communication as is recommended for OPA
-below.
+The following advice for Intel Omnipath interconnect will probably carry over to Mellanox EDR, HDR and Cray Aries interconnects. However, other interconnects may not require to devote as many threads to communication as is recommended for OPA below.
 
 * For best performance with Intel Omnipath interconnects it is essential that 512 huge 2MB pages be preallocated by the system administrator using 
 
-    echo 20 > /proc/sys/vm/nr_hugepages
+    echo 512 > /proc/sys/vm/nr_hugepages
 
 # NUMA related options.
 
@@ -470,7 +465,7 @@ The MKL flag enables use of BLAS and FFTW from the Intel Math Kernels Library.
 
 # ARM Neon nodes
 
-These nodes are in principle supported courtesy of work by  Nils Meyer and Guido Cossu.
+These nodes are supported courtesy of work by  Nils Meyer and Guido Cossu.
 
 ARM is part of our TeamCity continuous integration structure, thanks to assistance and cycle provisioning by the
 University of Regensburg. The code is thus expected to work on multi-core ARM servers, but performance
