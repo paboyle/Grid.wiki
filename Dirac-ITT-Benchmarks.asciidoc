@@ -384,7 +384,7 @@ As a (poor) proxy for changing the Skylake part number to investigate the optimu
 we have run a single rail OPA system on the 8170 part versus the number of threads per socket
 active.
 
-# 12 cores / socket
+## 12 cores / socket
 
    ==================================================================================
      L               Wilson          DWF4            DWF5 
@@ -397,7 +397,7 @@ active.
      Comparison point robustness: 0.690
     ==================================================================================
  
-# 14 cores / socket
+## 14 cores / socket
 
     ==================================================================================
      L               Wilson          DWF4            DWF5 
@@ -411,7 +411,7 @@ active.
     ==================================================================================
 
 
-# 16 cores / socket
+## 16 cores / socket
 
     ==================================================================================
      L               Wilson          DWF4            DWF5 
@@ -424,7 +424,7 @@ active.
      Comparison point robustness: 0.715
     ==================================================================================
 
-# 18 cores / socket
+## 18 cores / socket
 
     ==================================================================================
      L               Wilson          DWF4            DWF5 
@@ -437,7 +437,7 @@ active.
      Comparison point robustness: 0.736
     ==================================================================================
 
-# 20 cores / socket
+## 20 cores / socket
 
     ==================================================================================
      L               Wilson          DWF4            DWF5 
@@ -450,7 +450,7 @@ active.
      Comparison point robustness: 0.738
     ==================================================================================
 
-# 24 cores / socket
+## 24 cores / socket
 
     ==================================================================================
      L               Wilson          DWF4            DWF5 
