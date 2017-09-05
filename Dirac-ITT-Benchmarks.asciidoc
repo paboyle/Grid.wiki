@@ -10,6 +10,10 @@ under
 
 `benchmarks/Benchmark_ITT`
 
+and in the corresponding release:
+
+    https://github.com/paboyle/Grid/releases
+
 It should be run on
 
 1. Single node run
