@@ -44,7 +44,12 @@ cd Grid
 ##################
 mkdir build
 cd build
-../configure --enable-comms=mpi --enable-simd=GPU CXX=nvcc CXXFLAGS="-ccbin mpicxx -I$HOME/prefix/include/ -std=c++11" LDFLAGS=-L$HOME/prefix/lib/ --prefix $HOME/prefix	
+../configure --enable-comms=mpi          \
+             --enable-simd=GPU           \
+             --prefix $HOME/prefix       \
+             CXX=nvcc                    \
+             LDFLAGS=-L$HOME/prefix/lib/ \
+             CXXFLAGS="-ccbin mpicxx -gencode arch=compute_70,code=sm_70 -I$HOME/prefix/include/ -std=c++11" 
 make -j 40
 make install
 
