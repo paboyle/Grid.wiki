@@ -8,6 +8,20 @@ Welcome to the Grid wiki!
 
 ***
 
+**2019 Tesseract GPU compilation**
+
+[https://github.com/paboyle/Grid/wiki/Tesseract-GPU-compilation]
+(https://github.com/paboyle/Grid/wiki/Tesseract-GPU-compilation)
+
+***
+
+**2019 Tesseract CPU compilation**
+
+[https://github.com/paboyle/Grid/wiki/Tesseract-CPU-compilation]
+(https://github.com/paboyle/Grid/wiki/Tesseract-CPU-compilation)
+
+***
+
 **2017 DiRAC Benchmarks**
 
 [https://github.com/paboyle/Grid/wiki/Dirac-ITT-Benchmarks](https://github.com/paboyle/Grid/wiki/Dirac-ITT-Benchmarks)
