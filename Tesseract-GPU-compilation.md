@@ -73,18 +73,18 @@ cd build-gpu
 
 module load gcc
 module load cuda/cuda-9.2
-source /home/dp008/dp008/paboyle/Modules/openmpi/module.sh
-source /home/dp008/dp008/paboyle/Modules/hdf5/module.sh
-source /home/dp008/dp008/paboyle/Modules/lime/lime-1.3.2/module.sh
-source /home/dp008/dp008/paboyle/Modules/openssl/module.sh
 
 export MPICXX=mpicxx
 export CXX=nvcc
-export CXXFLAGS="-I/tessfs1/home/dp008/dp008/paboyle/Modules/openmpi/install/include/ -I/home/dp008/dp008/paboyle/Modules/hdf5/install/include/  -arch=sm_70 -gencode=arch=compute_70,code=compute_70 "
+export CXXFLAGS="-I/tessfs1/home/dp008/dp008/paboyle/Modules/openmpi/install/include/ -I/home/dp008/dp008/paboyle/Modules/hdf5/install/include/  -arch=sm_70 -gencode=arch=compute_70,code=compute_70  -Xcompiler -fopenmp "
 export LIBS="-lmpi "
 export LDFLAGS="-L/tessfs1/home/dp008/dp008/paboyle/Modules/openmpi/install/lib/ -L/tessfs1/home/dp008/dp008/paboyle/Modules/hdf5/install/lib/  "
 export LD_LIBRARY_PATH=/home/dp008/dp008/paboyle/Modules/psm2-10.8/opa-psm2-IFS_RELEASE_10_8_0_0_204/build_release/:$LD_LIBRARY_PATH
 
+source /home/dp008/dp008/paboyle/Modules/openmpi/module.sh
+source /home/dp008/dp008/paboyle/Modules/hdf5/module.sh
+source /home/dp008/dp008/paboyle/Modules/lime/lime-1.3.2/module.sh
+source /home/dp008/dp008/paboyle/Modules/openssl/module.sh
 
 ../configure \
 --enable-precision=single \
