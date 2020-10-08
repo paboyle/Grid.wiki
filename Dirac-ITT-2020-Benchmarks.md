@@ -79,6 +79,11 @@ SyCL is also valid option (it has been compiled), but we have not verified this 
 --enable-accelerator=sycl
 ```
 
+# Invocation
+```
+FILL ME
+```
+
 # Communications space
 
 A globals comms buffer is allocated with either MMAP (default) or SHMGET if 
