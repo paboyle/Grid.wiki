@@ -20,11 +20,11 @@ It should be run on
 
 1. Single node run
 
-2a) 128 node run for CPU systems (2x4x4x4) mpi decomposition
+2a) 64 node run for CPU systems (2x2x2x8) mpi decomposition
 
 OR
 
-2b) 32 node run (multi)-GPU nodes (4x2x2x2) nodes and 4x2x2x2N GPU's.
+2b) 16 node run (multi)-GPU nodes (2x2x2x2) nodes and 2x2x2x2N GPU's, where N is the number of GPU's on one node.
 
 3. (Optionally 2,4,8,16,32 and 64 node runs.)
 
