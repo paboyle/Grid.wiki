@@ -1,0 +1,97 @@
+# Benchmark_ITT
+
+Build instructions for Grid are available at https://github.com/paboyle/Grid
+
+The key Grid benchmark is located in branch:
+
+`release/dirac-ITT-2020`
+
+under 
+
+`benchmarks/Benchmark_ITT`
+
+and in the corresponding release:
+
+    https://github.com/paboyle/Grid/releases
+
+## Required runs
+
+It should be run on
+
+1. Single node run
+2a) 128 node run for CPU systems
+OR
+2b) 32 node run (multi)-GPU nodes
+
+3. (Optionally 2,4,8,16,32 and 64 node runs.)
+
+Log files should be collected after compile, run and threading parameters and compile options are optimised.
+These log files must be submitted in entirety.
+
+## Compilation
+
+The code can be compiled for two major node types
+
+Compile instructions/scripts are provided for
+
+. [Intel Skylake processors (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA)
+. [AMD Rome processors, single node, dual socket (Booster)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ROME)
+. [Nvidia NV100 + Skylake nodes (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA-GPU)
+. [Nvidia NV100 + IBM Power9 nodes (Summit)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-Summit-compilation)
+. [Nvidia A100 + AMD Rome nodes (Booster)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-Booster-compilation)
+
+However, details depend on cluster configurations and these are illustrative only.
+
+## NUMA and GPU mapping
+
+### A) Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
+
+The relevant numa affinity options in multicore nodes can make big changes to delivered performance.
+We recommend one MPI rank per numa domain with OMP_NUM_THREADS set to the number of cores in each NUMA domain.
+
+Examples include
+```
+IMPI_PIN=1 
+```
+for Intel MPI, and 
+```
+-map-by numa 
+```
+Under OpenMPI
+
+### B) Nvidia GPU based nodes. 
+
+We recommend running with one MPI-rank per GPU, dividing CPU cores evenly.
+
+Compute nodes without NVlink or equivalent will not deliver good performance.
+
+### C) AMD GPU based nodes. 
+
+We have compiled the code and run on MI-50 GPUs using the hip environment.
+```
+--enable-accelerator=hip
+```
+SyCL is also valid option (it has been compiled), but we have not verified this on modern hardware.
+```
+--enable-accelerator=sycl
+```
+
+# Communications space
+
+A globals comms buffer is allocated with either MMAP (default) or SHMGET (--enable-comms=mpi3). If 
+
+    --shm-hugepages
+
+is specified than the software requests that Linux provide 2MB huge pages. 
+This requires system administrator assistance to preserve and (mip3) enable the user to map these pages.
+
+
+# A64FX nodes
+
+These nodes are supported with grateful thanks to contributed work by Nils Meyer at Regensburg University.
+The compile target is 
+```
+  --enable-simd=A64FX
+```
+
+The code is claimed to work efficiently on Fujitsu ARM systems, but we have not been able to verify this ourselves.
