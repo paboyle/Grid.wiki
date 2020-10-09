@@ -91,7 +91,7 @@ A globals comms buffer is allocated with either MMAP (default) or SHMGET if
     --shm-hugepages
 ```
 is specified then the software requests that Linux provide 2MB huge pages. 
-This requires system administrator assistance to preserve and (mip3) enable the user to map these pages.
+This requires system administrator assistance to preserve and enable the user to map these pages.
 
 # A64FX nodes
 
