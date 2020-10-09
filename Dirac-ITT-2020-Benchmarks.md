@@ -49,7 +49,7 @@ Compile instructions/scripts are provided for
 
 However, details depend on cluster configurations and these are illustrative only.
 
-## NUMA and GPU mapping
+## CPU nodes
 
 ### A) Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
 
@@ -66,19 +66,22 @@ for Intel MPI, and
 ```
 Under OpenMPI
 
-### B) Nvidia GPU based nodes. 
+## Nvidia GPU based nodes. 
 
 We recommend running with one MPI-rank per GPU, dividing CPU cores evenly.
 
 Compute nodes without NVlink or equivalent will not deliver good performance.
 
-### C) AMD GPU based nodes. 
+## AMD GPU based nodes. 
 
 We have compiled the code and run on MI-50 GPUs using the hip environment.
 ```
 --enable-accelerator=hip
 ```
-SyCL is also valid option (it has been compiled), but we have not verified this on modern hardware.
+
+## Intel integrated GPU nodes
+
+SyCL is also valid option (it has been compiled with Intel OneAPI), but we have not verified this on modern discrete GPU hardware.
 ```
 --enable-accelerator=sycl
 ```
