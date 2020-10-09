@@ -39,7 +39,7 @@ The code can be compiled for two major node types
 
 Compile instructions/scripts are provided for
 
-* [Intel Skylake processors (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA)
+* [Intel Skylake/IceLake processors (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA)
 * [AMD Rome processors, single node, dual socket (Booster)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ROME)
 * [Nvidia NV100 + Skylake nodes (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA-GPU)
 * [Nvidia NV100 + IBM Power9 nodes (Summit)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-Summit-compilation)
