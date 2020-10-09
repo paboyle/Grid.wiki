@@ -103,3 +103,5 @@ The compile target is
 
 The code is claimed to work efficiently on Fujitsu ARM systems, but we have not been able to verify this ourselves.
 This target should enable both Fujitsu and Cray A64FX nodes to operate efficiently.
+
+See: [Nils Meyer's APLAT 2020 talk](https://conference-indico.kek.jp/event/113/contributions/2139/)
