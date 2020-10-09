@@ -51,7 +51,7 @@ However, details depend on cluster configurations and these are illustrative onl
 
 ## CPU nodes
 
-### A) Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
+### Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
 
 The relevant numa affinity options in multicore nodes can make big changes to delivered performance.
 We recommend one MPI rank per numa domain with OMP_NUM_THREADS set to the number of cores in each NUMA domain.
