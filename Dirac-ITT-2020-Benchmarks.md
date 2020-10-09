@@ -27,6 +27,7 @@ OR
 2b) 8 node run (multi)-GPU nodes (2x2x2xN) nodes and 2x2x2xN GPU's, where N is the number of GPU's on one node.
 
 Optionally:
+
 3. 2,4,8,16,32 and 64 node runs. Large job sizes give us greater confidence of scaling extrapolations and are advantageous.
 
 Log files should be collected after compile, run and threading parameters and compile options are optimised.
