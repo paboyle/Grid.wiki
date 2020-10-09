@@ -49,7 +49,7 @@ Compile instructions/scripts are provided for
 
 However, details depend on cluster configurations and these are illustrative only.
 
-## CPU nodes
+## CPU nodes & NUMA
 
 ### Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
 
