@@ -1,6 +1,6 @@
 # Benchmark_ITT
 
-Build instructions for Grid are available at https://github.com/paboyle/Grid
+Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid
 
 The key Grid benchmark is located in branch:
 
@@ -20,13 +20,13 @@ It should be run on
 
 1. Single node run
 
-2a) 64 node run for CPU systems (2x2x2x8) mpi decomposition
+2a) 32 node run for CPU systems (2x2x2x4) mpi decomposition
 
 OR
 
-2b) 16 node run (multi)-GPU nodes (2x2x2x2) nodes and 2x2x2x2N GPU's, where N is the number of GPU's on one node.
+2b) 8 node run (multi)-GPU nodes (2x2x2xN) nodes and 2x2x2xN GPU's, where N is the number of GPU's on one node.
 
-3. (Optionally 2,4,8,16,32 and 64 node runs.)
+3. Optionally 2,4,8,16,32 and 64 node runs. Large job sizes give us greater confidence of scaling extrapolations and are advantageous.
 
 Log files should be collected after compile, run and threading parameters and compile options are optimised.
 These log files must be submitted in entirety.
@@ -81,7 +81,7 @@ SyCL is also valid option (it has been compiled), but we have not verified this 
 
 # Invocation
 ```
-FILL ME
+./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
 ```
 
 # Communications space
