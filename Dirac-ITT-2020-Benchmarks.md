@@ -84,7 +84,7 @@ SyCL is also valid option (it has been compiled), but we have not verified this 
 ./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
 ```
 
-# Communications space
+## Huge pages
 
 A globals comms buffer is allocated with either MMAP (default) or SHMGET if 
 ```
@@ -93,7 +93,7 @@ A globals comms buffer is allocated with either MMAP (default) or SHMGET if
 is specified then the software requests that Linux provide 2MB huge pages. 
 This requires system administrator assistance to preserve and enable the user to map these pages.
 
-# A64FX nodes
+## A64FX nodes
 
 These nodes are supported with grateful thanks to contributed work by Nils Meyer at Regensburg University.
 The compile target is 
