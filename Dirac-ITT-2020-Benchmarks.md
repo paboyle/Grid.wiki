@@ -42,6 +42,7 @@ Compile instructions/scripts are provided for
 * [Nvidia NV100 + Skylake nodes (Tesseract)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-ICEXA-GPU)
 * [Nvidia NV100 + IBM Power9 nodes (Summit)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-Summit-compilation)
 * [Nvidia A100 + AMD Rome nodes (Booster)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-Booster-compilation)
+* [AMD MI50 + AMD Rome nodes (Durham)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-MI50-compilation)
 
 However, details depend on cluster configurations and these are illustrative only.
 
