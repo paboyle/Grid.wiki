@@ -89,12 +89,14 @@ SyCL is also valid option (it has been compiled), but we have not verified this 
 
 ## Huge pages
 
-A globals comms buffer is allocated with either MMAP (default) or SHMGET if 
+On CPU compiles, a globals comms buffer is allocated with either MMAP (default) or SHMGET if 
 ```
     --shm-hugepages
 ```
 is specified then the software requests that Linux provide 2MB huge pages. 
 This requires system administrator assistance to preserve and enable the user to map these pages.
+
+For GPU compiles this comms buffer is device memory.
 
 ## A64FX nodes
 
