@@ -1,6 +1,6 @@
-# Benchmark_ITT
+Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid.
 
-Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid
+# Benchmark_ITT
 
 The key Grid benchmark is located in branch:
 
@@ -148,7 +148,7 @@ SyCL is also valid option (it has been compiled with Intel OneAPI), but we have 
 --enable-accelerator=sycl
 ```
 
-# Invocation
+## Invocation
 ```
 ./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
 ```
@@ -176,3 +176,47 @@ The code is claimed to work efficiently on Fujitsu ARM systems, but we have not 
 This target should enable both Fujitsu and Cray A64FX nodes to operate efficiently.
 
 See: [Nils Meyer's APLAT 2020 talk](https://conference-indico.kek.jp/event/113/contributions/2139/)
+
+# Benchmark_IO
+The I/O benchmark can be found under `benchmarks/Benchmark_IO` in your Grid build directory.
+This benchmark will write and read back large arrays of random numbers in parallel for a range of local volumes. For a given local volume `L` the size of the written array is `proc*12*L*16` bytes, where `proc` is the number of MPI processes.
+
+The program uses two strategies for I/O
+
+1. Each MPI process reads/writes its local array into a separate file using the C++ standard library.
+2. MPI processes collectively read/write in one single file using Grid's routine based on MPI-2 I/O.
+
+When a file is read back, it undergoes a checksum verification, and the program aborts in case of checksum mismatch.
+Each file contains different random data.
+The benchmark will loop over local volumes between 8^4 and 48^4, and repeat the whole measurement 10 times.
+
+At the end of the execution the benchmark will print summary tables on the standard output. These tables contain
+
+* a summary of individual results averaged over the 10 passes, with their standard deviations;
+* the robustness of individual results over the 10 passes in %, closer to 100% is better (robustness = 100% - standard deviation/mean);
+* a summary of results averaged over the volume range 24^4-48^4, with their standard deviations;
+* the robustness of the volume-averaged results.
+
+## Requested runs
+Similarly to `Benchmark_ITT`, it must be run on 64 CPU nodes using a (2x2x2x4) MPI decomposition.
+
+Log files should be collected after compile, run and threading parameters and compile options are optimised.
+These log files must be submitted in entirety. Several results can be submitted for different file system parameters.
+
+## Compilation
+Identical to `Benchmark_ITT`.
+
+## Invocation
+```
+./Benchmark_IO --mpi 2.2.2.4
+```
+
+## Lustre stripping
+With the Lustre file system, using stripping has a very significant impact on the results. In particular, optimal performances for strategies 1. and 2. might not be achieved with the same stripping parameters due to the different number of files. The benchmark writes files in the directory from which `Benchmark_IO` was executed. To create a directory with specific stripping parameters, one uses
+
+```
+mkdir dir
+lfs setstripe -c <no> -S <size> dir
+```
+
+where `<no>` is the number of stripes and `<size>` is the stripe size. Running `Benchmark_IO` from within `dir` will benchmark this specific choice of parameters.
