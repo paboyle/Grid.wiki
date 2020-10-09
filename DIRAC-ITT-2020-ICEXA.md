@@ -2,10 +2,10 @@
 ####################################
 # Grid directory and support directory
 ####################################
-export prefix=$HOME/prefix
-export grid=$HOME/GridCompile
-mkdir $prefix
-mkdir $grid
+export prefix=$HOME/ITT/prefix
+export grid=$HOME//ITT/GridCompile
+mkdir -p $prefix
+mkdir -p $grid
 
 ##################
 #LIME
@@ -65,18 +65,36 @@ git clone https://paboyle@github.com/paboyle/Grid
 cd Grid
 ./bootstrap.sh
 
+source /home/dp008/dp008/paboyle/Modules/hdf5/module.sh
+module load intel-tools-18
+#########################
+# build for CPU
+#########################
+cd $grid
+cd Grid
+mkdir build-nc3
+cd build-nc3
+
+../configure --enable-comms=mpi-auto     \
+             --enable-simd=AVX2          \
+             --prefix $HOME/prefix-cpu   \
+             CXX=g++                     \
+             MPICXX=mpiicpc              \
+             LDFLAGS=-L$HOME/prefix/lib/ \
+             CXXFLAGS="-I$HOME/prefix/include/ -std=c++11 -fpermissive"
+make -j 24
 
 #########################
 # build for CPU
 #########################
-module load intel-tools-18
-mkdir build-cpu
-cd build-cpu
-
-source /home/dp008/dp008/paboyle/Modules/hdf5/module.sh
+cd $grid
+cd Grid
+mkdir build-nc4
+cd build-nc4
 
 ../configure --enable-comms=mpi-auto     \
              --enable-simd=AVX2          \
+             --enable-Nc=4          \
              --prefix $HOME/prefix-cpu   \
              CXX=g++                     \
              MPICXX=mpiicpc              \
