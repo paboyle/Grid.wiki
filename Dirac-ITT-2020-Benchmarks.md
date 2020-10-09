@@ -1,5 +1,8 @@
 Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid.
 
+1. [Benchmark_ITT](#benchmark_itt)
+2. [Benchmark_IO](#benchmark_io)
+
 # Benchmark_ITT
 
 The key Grid benchmark is located in branch:
