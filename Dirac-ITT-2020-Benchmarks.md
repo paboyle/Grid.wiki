@@ -191,17 +191,17 @@ The program uses two strategies for I/O
 
 When a file is read back, it undergoes a checksum verification, and the program aborts in case of checksum mismatch.
 Each file contains different random data.
-The benchmark will loop over local volumes between 8^4 and 48^4, and repeat the whole measurement 10 times.
+The benchmark will loop over local volumes between 8^4 and 32^4, and repeat the whole measurement 10 times.
 
 At the end of the execution the benchmark will print summary tables on the standard output. These tables contain
 
 * a summary of individual results averaged over the 10 passes, with their standard deviations;
 * the robustness of individual results over the 10 passes in %, closer to 100% is better (robustness = 100% - standard deviation/mean);
-* a summary of results averaged over the volume range 24^4-48^4, with their standard deviations;
+* a summary of results averaged over the volume range 24^4-32^4, with their standard deviations;
 * the robustness of the volume-averaged results.
 
 ## Requested runs
-Similarly to `Benchmark_ITT`, it must be run on 64 CPU nodes using a (2x2x2x4) MPI decomposition.
+Similarly to `Benchmark_ITT`, it must be run on 64 CPU nodes using a (2x2x4x4) MPI decomposition.
 
 Log files should be collected after compile, run and threading parameters and compile options are optimised.
 These log files must be submitted in entirety. Several results can be submitted for different file system parameters.
@@ -211,7 +211,7 @@ Identical to `Benchmark_ITT`.
 
 ## Invocation
 ```
-./Benchmark_IO --mpi 2.2.2.4
+./Benchmark_IO --mpi 2.2.4.4
 ```
 
 ## Lustre stripping
