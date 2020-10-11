@@ -1,25 +1,24 @@
+# 1. Dirac ITT 2020 Grid Benchmarks
+
 The two Grid based benchmarks for the 2020 Dirac ITT are located in the build directories of the Grid package.
 
 Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid.
-
-1. [Benchmark_ITT](#benchmark_itt)
-2. [Benchmark_IO](#benchmark_io)
 
 The key Grid benchmarks are located in branch:
 
 `release/dirac-ITT-2020`
 
-under the build directories
+and in the corresponding release:
+
+    https://github.com/paboyle/Grid/releases
+
+with binaries found under the build directories as:
 
 `benchmarks/Benchmark_ITT`
 
 and
 
 `benchmarks/Benchmark_IO`
-
-and in the corresponding release:
-
-    https://github.com/paboyle/Grid/releases
 
 ## Compilation
 
@@ -60,7 +59,7 @@ We have compiled the code and run on MI-50 GPUs using the hip environment.
 ```
 We have not had access to MI-100 GPU's, but anticipate these may be cost effective.
 
-# Benchmark_ITT
+# 2. Benchmark_ITT
 
 ## Requested baseline runs
 
@@ -83,55 +82,69 @@ These log files must be submitted in entirety, and organised in a way that the r
 invocation parameters are clearly communicated.
 
 ## Invocation
-64 node CPU, 1 socket
-```
-Benchmark_ITT --mpi 2.2.4.4 --shm 2048  
-```
-64 node CPU, 2 socket
-```
-Benchmark_ITT --mpi 4.2.4.4 --shm 2048  
-```
-Single node 2 socket
+
+### 1. Single node
+
+Single CPU node (if 2 socket)
 ```
 Benchmark_ITT --mpi 2.1.1.1 --shm 2048  
 ```
-Single node 1 socket
+Single CPU node (if 1 socket)
 ```
 Benchmark_ITT --mpi 1.1.1.1 --shm 2048  
 ```
-16 node GPU, 4 gpu's
-```
-Benchmark_ITT --mpi 2.2.2.8 --shm 2048  
-```
-single node GPU, 4 gpu's
+Single GPU node, 4 gpu's
 ```
 Benchmark_ITT --mpi 1.1.1.4 --shm 2048  
 ```
-single node GPU, 1 gpu
+Single GPU node, 1 gpu
 ```
 Benchmark_ITT --mpi 1.1.1.1 --shm 2048  
 ```
-Single node 1 socket
+
+### 2. a) 64 node CPU
+
+64 node CPU (if 1 socket)
+```
+Benchmark_ITT --mpi 2.2.4.4 --shm 2048  
+```
+64 node CPU, (if 2 socket)
+```
+Benchmark_ITT --mpi 4.2.4.4 --shm 2048  
+```
+
+### 2. b) 16 node GPU
+
+16 node GPU, 4 gpu's
+```
+Benchmark_ITT --mpi 2.2.2.8 --shm 2048  
 ```
 
 ## Submission of projected figures
 
 A baseline run must be submitted based on measurements of real hardware at the target node count.
+However, these may be modified by an adjustment to allow for changes to the proposed node specification to adjust for different
+node parts compared to the baseline run. 
 
-These may be modified by an adjustment to allow for changes to the proposed node specification to adjust for different
-node parts compared to the baseline run. For example, runs on parts with fewer cores could be synthetically projected by
-running on a full core-count part with partial thread counts. Another example could be an estimated effective of increasing or
-decreasing the number or type of fabric interfaces based on measurements with smaller node counts. Any such corrections to the
-throughput, and supporting evidence upon which such corrections are estimated, must be clearly indicated and supporting
-evidence provided in the proposal. 
+For example, runs on parts with fewer cores could be synthetically projected by
+running on a full core-count part with partial thread counts, which would be a high confidence projection. 
+Another example could be an estimated effective of increasing or
+decreasing the number or type of fabric interfaces based on measurements with smaller node counts, where more detailed
+discussion of timing would be required. 
 
-The intent is to enable vendors some ability 
-to fine tune system configuration without imposing a large cost or disruption to their internal clusters, while 
-miniming risk of incorrect extrapolations.
+Any such corrections to the throughput, along with supporting evidence upon which such corrections are estimated, must 
+be clearly indicated and supporting evidence provided in the proposal. The quality of the supporting evidence 
+for such projections will be scored and that score may be used to take a weighted average of the baseline and 
+predicted runs with weighting to a confidence score of the supporting evidence.
+
+The intent is to give vendors ability to fine tune system configuration without 
+imposing a large cost or disruption in reconfiguring their internal clusters. The rules are designed to 
+allow maximum flexibility while minimising the risk of substantially incorrect extrapolations propagating 
+into the scoring.
 
 ## Total throughput 
 
-The aggregate system performance submitted should be estimated as the sum of the estimated CPU and (if present) GPU partition 
+The aggregate system performance score should be estimated as the sum of the estimated CPU and (if present) GPU partition 
 throughputs via: 
 
 ###Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
