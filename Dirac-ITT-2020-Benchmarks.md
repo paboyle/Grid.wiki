@@ -52,6 +52,39 @@ Compile instructions/scripts are provided for
 
 However, details depend on cluster configurations and these are illustrative only.
 
+
+## A64FX nodes
+
+These nodes are supported with grateful thanks to contributed work by Nils Meyer at Regensburg University.
+The compile target is 
+```
+  --enable-simd=A64FX
+```
+
+The code is claimed to work efficiently on Fujitsu ARM systems, but we have not been able to verify this ourselves.
+This target should enable both Fujitsu and Cray A64FX nodes to operate efficiently.
+
+See: [Nils Meyer's APLAT 2020 talk](https://conference-indico.kek.jp/event/113/contributions/2139/)
+
+## AMD GPU based nodes. 
+
+We have compiled the code and run on MI-50 GPUs using the hip environment.
+```
+--enable-accelerator=hip
+```
+
+## Intel integrated GPU nodes
+
+SyCL is also valid option (it has been compiled with Intel OneAPI), but we have not verified this on modern discrete GPU hardware.
+```
+--enable-accelerator=sycl
+```
+
+# Invocation
+```
+./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
+```
+
 ## CPU nodes & NUMA
 
 ### Multicore CPU, where the code is hybrid OpenMP + MPI with NUMA socket aware optimisations. 
@@ -72,7 +105,8 @@ for Intel MPI, and
 ```
 Under OpenMPI
 
-If your MPI does not support process binding, invoke through a wrapper script to give MPI and CUDA no choice, such as (Booster):
+If your MPI does not support process binding, invoke through a wrapper script to give MPI and CUDA no choice, such as (Booster).
+The following wrapper script proved useful for CPU an GPU execution on Booster for NUMA and GPU-HFI proximity reasons.
 ```
 #!/bin/sh
 if [ $SLURM_LOCALID = "0" ]
@@ -137,25 +171,6 @@ We recommend running with one MPI-rank per GPU, dividing CPU cores evenly.
 
 Compute nodes without NVlink or equivalent will not deliver good performance.
 
-## AMD GPU based nodes. 
-
-We have compiled the code and run on MI-50 GPUs using the hip environment.
-```
---enable-accelerator=hip
-```
-
-## Intel integrated GPU nodes
-
-SyCL is also valid option (it has been compiled with Intel OneAPI), but we have not verified this on modern discrete GPU hardware.
-```
---enable-accelerator=sycl
-```
-
-## Invocation
-```
-./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
-```
-
 ## Huge pages
 
 On CPU compiles, a globals comms buffer is allocated with either MMAP (default) or SHMGET if 
@@ -166,19 +181,6 @@ is specified then the software requests that Linux provide 2MB huge pages.
 This requires system administrator assistance to preserve and enable the user to map these pages.
 
 For GPU compiles this comms buffer is device memory.
-
-## A64FX nodes
-
-These nodes are supported with grateful thanks to contributed work by Nils Meyer at Regensburg University.
-The compile target is 
-```
-  --enable-simd=A64FX
-```
-
-The code is claimed to work efficiently on Fujitsu ARM systems, but we have not been able to verify this ourselves.
-This target should enable both Fujitsu and Cray A64FX nodes to operate efficiently.
-
-See: [Nils Meyer's APLAT 2020 talk](https://conference-indico.kek.jp/event/113/contributions/2139/)
 
 # Benchmark_IO
 The I/O benchmark can be found under `benchmarks/Benchmark_IO` in your Grid build directory.
