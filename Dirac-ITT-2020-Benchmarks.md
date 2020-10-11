@@ -1,29 +1,35 @@
+The two Grid based benchmarks for the 2020 Dirac ITT are located in the build directories under benchmarks/Benchmark_ITT and benchmarks/Benchmark_IO.
+
 Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid.
 
 1. [Benchmark_ITT](#benchmark_itt)
 2. [Benchmark_IO](#benchmark_io)
 
-# Benchmark_ITT
+# Benchmark_ITT and Benchmark_IO
 
-The key Grid benchmark is located in branch:
+The key Grid benchmarks are located in branch:
 
 `release/dirac-ITT-2020`
 
-under 
+under the build directories
 
 `benchmarks/Benchmark_ITT`
+
+and
+
+`benchmarks/Benchmark_IO`
 
 and in the corresponding release:
 
     https://github.com/paboyle/Grid/releases
 
-## Requested runs
+## Requested baseline runs
 
-It must be run on
+It must be run and submitted on both Nc=3 and Nc=4 compiles, with Nc=3 contributing to the system throughput metric.
 
-1. Single node run
+1. Single node runs on both CPU and (if GPU's are included in the proposal) single multi-GPU node and single GPU execution.
 
-2a) 64 node run for CPU systems (2x2x2x4) mpi decomposition
+2a) 64 node run for CPU nodes (2Nx2x4x4) mpi decomposition where N is the number of sockets on a node
 
 OR
 
@@ -31,14 +37,39 @@ OR
 
 Optionally:
 
-3. 2,4,8,16,32 and 64 node runs. Large job sizes give us greater confidence of scaling extrapolations and are advantageous.
+3. 2,4,8,16,32 and 64 node runs. Large job sizes will give us greater confidence of scaling extrapolations and are advantageous.
 
 Log files should be collected after compile, run and threading parameters and compile options are optimised.
-These log files must be submitted in entirety.
+These log files must be submitted in entirety, and organised in a way that the run 
+invocation parameters are clearly communicated.
+
+## Projected figures
+
+A baseline run may be modified by an adjustment to allow for changes to the node specification to adjust for different
+node parts compared to the baseline run. For example, runs on parts with fewer cores could be synthetically projected by
+running on a full core-count part with partial thread counts. Another example could be an estimated effective of increasing or
+decreasing the number or type of fabric interfaces based on measurements with smaller node counts. Any such corrections to the
+throughput, and supporting evidence upon which such corrections are estimated, must be clearly indicated and supporting
+evidence provided in the proposal. The intent is to enable vendors some ability 
+to fine tune system configuration without imposing a large cost or disruption to their internal clusters, while 
+miniming risk of incorrect extrapolations.
+
+## Total throughput 
+
+The aggregate system performance submitted should be estimated as the sum of the estimated CPU and (if present) GPU partition 
+throughputs via: 
+
+###Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
+ 
+###Gpu throughput = (16 node Benchmark result) x (total gpu node count) / 16 
+ 
+###System throughput = CPU throughput + GPU throughput 
+
+Naturally the result will be an aggregate total system Gflop/s throughput.
 
 ## Compilation
 
-The code can be compiled for two major node types
+The code can be compiled for two major node types: multicore CPU and GPU.
 
 Compile instructions/scripts are provided for
 
@@ -50,8 +81,9 @@ Compile instructions/scripts are provided for
 * [AMD MI50 + AMD Rome nodes (Durham)](https://github.com/paboyle/Grid/wiki/DIRAC-ITT-2020-MI50-compilation)
 * [A64FX](https://conference-indico.kek.jp/event/113/contributions/2139/)
 
-However, details depend on cluster configurations and these are illustrative only.
-
+However, details will depend on cluster software configurations and these are illustrative only, and provided as examples
+to help vendors prepare submissions. These scripts compile the code twice (with build-Nc3 and build-Nc4), with the
+two different scenarios submitted but only Nc=3 contributing to the DR1 measure of system throughput.
 
 ## A64FX nodes
 
@@ -72,17 +104,12 @@ We have compiled the code and run on MI-50 GPUs using the hip environment.
 ```
 --enable-accelerator=hip
 ```
+We have not had access to MI-100 GPU's, but anticipate these may be cost effective.
 
-## Intel integrated GPU nodes
-
-SyCL is also valid option (it has been compiled with Intel OneAPI), but we have not verified this on modern discrete GPU hardware.
-```
---enable-accelerator=sycl
-```
 
 # Invocation
 ```
-./Benchmark_ITT --mpi 2.2.2.4 --shm 2048  
+./Benchmark_ITT --mpi 2.2.4.4 --shm 2048  
 ```
 
 ## CPU nodes & NUMA
