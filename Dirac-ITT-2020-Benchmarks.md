@@ -1,11 +1,9 @@
-The two Grid based benchmarks for the 2020 Dirac ITT are located in the build directories under benchmarks/Benchmark_ITT and benchmarks/Benchmark_IO.
+The two Grid based benchmarks for the 2020 Dirac ITT are located in the build directories of the Grid package.
 
 Build instructions for Grid are available on the Wiki at https://github.com/paboyle/Grid.
 
 1. [Benchmark_ITT](#benchmark_itt)
 2. [Benchmark_IO](#benchmark_io)
-
-# Benchmark_ITT and Benchmark_IO
 
 The key Grid benchmarks are located in branch:
 
