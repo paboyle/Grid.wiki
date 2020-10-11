@@ -23,50 +23,6 @@ and in the corresponding release:
 
     https://github.com/paboyle/Grid/releases
 
-## Requested baseline runs
-
-It must be run and submitted on both Nc=3 and Nc=4 compiles, with Nc=3 contributing to the system throughput metric.
-
-1. Single node runs on both CPU and (if GPU's are included in the proposal) single multi-GPU node and single GPU execution.
-
-2a) 64 node run for CPU nodes (2Nx2x4x4) mpi decomposition where N is the number of sockets on a node
-
-OR
-
-2b) 16 node run (multi)-GPU nodes (2x2x2x2N) nodes and 2x2x2x2N GPU's, where N is the number of GPU's on one node.
-
-Optionally:
-
-3. 2,4,8,16,32 and 64 node runs. Large job sizes will give us greater confidence of scaling extrapolations and are advantageous.
-
-Log files should be collected after compile, run and threading parameters and compile options are optimised.
-These log files must be submitted in entirety, and organised in a way that the run 
-invocation parameters are clearly communicated.
-
-## Projected figures
-
-A baseline run may be modified by an adjustment to allow for changes to the node specification to adjust for different
-node parts compared to the baseline run. For example, runs on parts with fewer cores could be synthetically projected by
-running on a full core-count part with partial thread counts. Another example could be an estimated effective of increasing or
-decreasing the number or type of fabric interfaces based on measurements with smaller node counts. Any such corrections to the
-throughput, and supporting evidence upon which such corrections are estimated, must be clearly indicated and supporting
-evidence provided in the proposal. The intent is to enable vendors some ability 
-to fine tune system configuration without imposing a large cost or disruption to their internal clusters, while 
-miniming risk of incorrect extrapolations.
-
-## Total throughput 
-
-The aggregate system performance submitted should be estimated as the sum of the estimated CPU and (if present) GPU partition 
-throughputs via: 
-
-###Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
- 
-###Gpu throughput = (16 node Benchmark result) x (total gpu node count) / 16 
- 
-###System throughput = CPU throughput + GPU throughput 
-
-Naturally the result will be an aggregate total system Gflop/s throughput.
-
 ## Compilation
 
 The code can be compiled for two major node types: multicore CPU and GPU.
@@ -106,11 +62,93 @@ We have compiled the code and run on MI-50 GPUs using the hip environment.
 ```
 We have not had access to MI-100 GPU's, but anticipate these may be cost effective.
 
+# Benchmark_ITT
 
-# Invocation
+## Requested baseline runs
+
+It must be run and submitted on both Nc=3 and Nc=4 compiles, with Nc=3 contributing to the system throughput metric.
+
+1. Single node runs on both CPU and (if GPU's are included in the proposal) single multi-GPU node and single GPU execution.
+
+2a) 64 node run for CPU nodes (2Nx2x4x4) mpi decomposition where N is the number of sockets on a node
+
+OR
+
+2b) 16 node run (multi)-GPU nodes (2x2x2x2N) nodes and 2x2x2x2N GPU's, where N is the number of GPU's on one node.
+
+Optionally:
+
+3. 2,4,8,16,32 and 64 node runs. Large job sizes will give us greater confidence of scaling extrapolations and are advantageous.
+
+Log files should be collected after compile, run and threading parameters and compile options are optimised.
+These log files must be submitted in entirety, and organised in a way that the run 
+invocation parameters are clearly communicated.
+
+## Invocation
+64 node CPU, 1 socket
 ```
-./Benchmark_ITT --mpi 2.2.4.4 --shm 2048  
+Benchmark_ITT --mpi 2.2.4.4 --shm 2048  
 ```
+64 node CPU, 2 socket
+```
+Benchmark_ITT --mpi 4.2.4.4 --shm 2048  
+```
+Single node 2 socket
+```
+Benchmark_ITT --mpi 2.1.1.1 --shm 2048  
+```
+Single node 1 socket
+```
+Benchmark_ITT --mpi 1.1.1.1 --shm 2048  
+```
+16 node GPU, 4 gpu's
+```
+Benchmark_ITT --mpi 2.2.2.8 --shm 2048  
+```
+single node GPU, 4 gpu's
+```
+Benchmark_ITT --mpi 1.1.1.4 --shm 2048  
+```
+single node GPU, 1 gpu
+```
+Benchmark_ITT --mpi 1.1.1.1 --shm 2048  
+```
+Single node 1 socket
+```
+
+## Submission of projected figures
+
+A baseline run must be submitted based on measurements of real hardware at the target node count.
+
+These may be modified by an adjustment to allow for changes to the proposed node specification to adjust for different
+node parts compared to the baseline run. For example, runs on parts with fewer cores could be synthetically projected by
+running on a full core-count part with partial thread counts. Another example could be an estimated effective of increasing or
+decreasing the number or type of fabric interfaces based on measurements with smaller node counts. Any such corrections to the
+throughput, and supporting evidence upon which such corrections are estimated, must be clearly indicated and supporting
+evidence provided in the proposal. 
+
+The intent is to enable vendors some ability 
+to fine tune system configuration without imposing a large cost or disruption to their internal clusters, while 
+miniming risk of incorrect extrapolations.
+
+## Total throughput 
+
+The aggregate system performance submitted should be estimated as the sum of the estimated CPU and (if present) GPU partition 
+throughputs via: 
+
+###Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
+ 
+###Gpu throughput = (16 node Benchmark result) x (total gpu node count) / 16 
+ 
+###System throughput = CPU throughput + GPU throughput 
+
+Naturally the result will be an aggregate total system Gflop/s throughput.
+
+## (Nvidia and AMD) GPU based nodes. 
+
+We recommend running with one MPI-rank per GPU, dividing CPU cores evenly.
+
+Compute nodes without NVlink or Infinity fabric based will not deliver good performance and will not be considered.
 
 ## CPU nodes & NUMA
 
@@ -132,8 +170,11 @@ for Intel MPI, and
 ```
 Under OpenMPI
 
-If your MPI does not support process binding, invoke through a wrapper script to give MPI and CUDA no choice, such as (Booster).
-The following wrapper script proved useful for CPU an GPU execution on Booster for NUMA and GPU-HFI proximity reasons.
+### Manual NUMA, GPU, and HFI binding
+
+If your MPI does not support process binding, invoke through a wrapper script to give MPI and CUDA no choice but to do the right thing.
+We give an example from the Booster system. The following wrapper script proved useful for CPU an 
+GPU execution on Booster for NUMA and GPU-HFI proximity reasons.
 ```
 #!/bin/sh
 if [ $SLURM_LOCALID = "0" ]
@@ -192,13 +233,7 @@ echo $CMD
 $CMD
 ```
 
-## Nvidia GPU based nodes. 
-
-We recommend running with one MPI-rank per GPU, dividing CPU cores evenly.
-
-Compute nodes without NVlink or equivalent will not deliver good performance.
-
-## Huge pages
+### Huge pages
 
 On CPU compiles, a globals comms buffer is allocated with either MMAP (default) or SHMGET if 
 ```
@@ -206,10 +241,12 @@ On CPU compiles, a globals comms buffer is allocated with either MMAP (default) 
 ```
 is specified then the software requests that Linux provide 2MB huge pages. 
 This requires system administrator assistance to preserve and enable the user to map these pages.
+Hugetlbfs is also an appropriate solution. Any performance gain will vary with MPI fabric type.
 
 For GPU compiles this comms buffer is device memory.
 
 # Benchmark_IO
+
 The I/O benchmark can be found under `benchmarks/Benchmark_IO` in your Grid build directory.
 This benchmark will write and read back large arrays of random numbers in parallel for a range of local volumes. For a given local volume `L` the size of the written array is `proc*12*L*16` bytes, where `proc` is the number of MPI processes.
 
