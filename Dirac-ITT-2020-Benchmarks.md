@@ -147,11 +147,11 @@ into the scoring.
 The aggregate system performance score should be estimated as the sum of the estimated CPU and (if present) GPU partition 
 throughputs via: 
 
-###Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
+### Cpu throughput = (64 node Benchmark result) x (total cpu node count) / 64  
  
-###Gpu throughput = (16 node Benchmark result) x (total gpu node count) / 16 
+### Gpu throughput = (16 node Benchmark result) x (total gpu node count) / 16 
  
-###System throughput = CPU throughput + GPU throughput 
+### System throughput = CPU throughput + GPU throughput 
 
 Naturally the result will be an aggregate total system Gflop/s throughput.
 
