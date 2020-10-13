@@ -4,8 +4,6 @@ Similar to other systems for prerequisites.
 ../configure --enable-unified=no \
 	     --enable-accelerator=hip \
 	     --enable-comms=mpi3-auto \
-	     --enable-precision=single \
-	     --disable-openmp \
 	     --enable-simd=GPU \
 	     --enable-gen-simd-width=64 \
 	     CXX=hipcc \
