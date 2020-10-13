@@ -287,8 +287,13 @@ These log files must be submitted in entirety. Several results can be submitted 
 Identical to `Benchmark_ITT`.
 
 ## Invocation
+64 node CPU (if 1 socket)
 ```
-./Benchmark_IO --mpi 2.2.4.4
+Benchmark_IO --mpi 2.2.4.4
+```
+64 node CPU, (if 2 socket)
+```
+Benchmark_IO --mpi 4.2.4.4
 ```
 
 ## Lustre stripping
