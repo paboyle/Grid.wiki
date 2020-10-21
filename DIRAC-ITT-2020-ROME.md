@@ -1,3 +1,11 @@
+Similar to Tesseract, but suggest LLVM:
 ```
-shell script
+../configure --enable-comms=mpi     \
+             --enable-simd=AVX2          \
+             --prefix $HOME/prefix-cpu   \
+             MPICXX=mpicxx              \
+             LDFLAGS=-L$HOME/prefix/lib/ \
+             CXXFLAGS="-I$HOME/prefix/include/ -std=c++11 -fpermissive"
+make -j 24
 ```
+
