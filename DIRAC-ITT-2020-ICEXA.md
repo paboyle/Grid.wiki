@@ -44,8 +44,7 @@ cd $prefix
 wget http://www.fftw.org/fftw-3.3.8.tar.gz
 tar xvzf fftw-3.3.8.tar.gz
 cd fftw-3.3.8
-./configure --prefix $prefix  --enable-avx2 --enable-float 
-
+./configure --prefix $prefix  --enable-avx2 
 
 ##################
 #OpenSSL
