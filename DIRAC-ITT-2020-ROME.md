@@ -1,4 +1,4 @@
-Similar to Tesseract, but suggest LLVM:
+Use AVX2, similar to ICEXA (CPU), but suggest LLVM:
 ```
 ../configure --enable-comms=mpi     \
              --enable-simd=AVX2          \
