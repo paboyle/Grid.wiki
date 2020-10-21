@@ -9,3 +9,5 @@ Use AVX2, similar to ICEXA (CPU), but suggest LLVM:
 make -j 24
 ```
 
+Usage of one MPI rank per NUMA domain is recommended, and we have found one NUMA domain per socket to be best as BIOS configuration.
+
