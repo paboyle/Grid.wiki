@@ -87,7 +87,6 @@ source /home/dp008/dp008/paboyle/Modules/lime/lime-1.3.2/module.sh
 source /home/dp008/dp008/paboyle/Modules/openssl/module.sh
 
 ../configure \
---enable-precision=single \
 --enable-simd=GPU \
 --enable-comms=mpi3-auto  \
 --enable-gen-simd-width=32 \
