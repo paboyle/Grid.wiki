@@ -1,6 +1,7 @@
 Similar to other systems for prerequisites.
 
 ```
+export PATH=/opt/rocm/bin:${PATH}
 ../configure --enable-unified=no \
 	     --enable-accelerator=hip \
 	     --enable-comms=mpi3-auto \
@@ -8,7 +9,7 @@ Similar to other systems for prerequisites.
 	     --enable-gen-simd-width=64 \
 	     CXX=hipcc \
 	     MPICXX=mpicxx \
-	     CPPFLAGS="-I/opt/rocm-3.7.0/rocthrust/include/"
-	     LDFLAGS="-L/opt/rocm-3.7.0/rocthrust/lib/"
+	     CPPFLAGS="-I/opt/rocm/rocthrust/include" \
+	     LDFLAGS="-L/opt/rocm/rocthrust/lib"
 ```
 Manually removed Gparity code due to HIP compiler internal compiler error, then it worked.
