@@ -22,5 +22,14 @@ The result for the single node is 5.319 TF/s
 Comparison point     result: 5319045.877 Mflop/s per node
 ```
 
-## Example output (single node of Summit):
+## Example output (single node of Summit):
+
+[grid.configure.summary](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.grid.configure.summary)
+
+Invocation:
+```
+jsrun --smpiargs=-gpu --nrs 6 --rs_per_host 6 --tasks_per_rs 1 --cpu_per_rs 6 --gpu_per_rs 1 ./Benchmark_ITT --mpi 1.1.1.6 --shm 2048  
+```
+
+[Single node, 6 GPU, run log (5.3TF/s result).](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.ITT.1node.log)
 
