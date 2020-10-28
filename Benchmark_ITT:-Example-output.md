@@ -33,3 +33,8 @@ jsrun --smpiargs=-gpu --nrs 6 --rs_per_host 6 --tasks_per_rs 1 --cpu_per_rs 6 --
 
 [Single node, 6 GPU, run log (5.3TF/s result).](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.ITT.1node.log)
 
+This log gave the above result. The per node performance drops when more than one node is used.
+Summit has only dual rail EDR, and is network bandwidth limited giving around 1.2 TF/s per node on 8 nodes or more.
+Increased interconnect provision would make sense. 
+
+A100 is expected to perform best with 1:1 ratio of GPU's to HDR interfaces.
