@@ -37,4 +37,4 @@ This log gave the above result. The per node performance drops when more than on
 Summit has only dual rail EDR, and is network bandwidth limited giving around 1.2 TF/s per node on 8 nodes or more.
 Increased interconnect provision would make sense. 
 
-A100 is expected to perform best with 1:1 ratio of GPU's to HDR interfaces.
+A100 is expected to perform best with 1:1 ratio of GPU's to 200 Gbit/s interfaces.
