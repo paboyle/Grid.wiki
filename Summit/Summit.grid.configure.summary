@@ -1,0 +1,62 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Summary of configuration for Grid v0.7.0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----- GIT VERSION -------------------------------------
+commit: 6b1486e
+branch: develop
+date  : 2020-10-08
+----- PLATFORM ----------------------------------------
+architecture (build)        : powerpc64le
+os (build)                  : linux-gnu
+architecture (target)       : powerpc64le
+os (target)                 : linux-gnu
+compiler vendor             : gnu
+compiler version            : 
+----- BUILD OPTIONS -----------------------------------
+Nc                          : 3
+SIMD                        : GPU (width= 64)
+Threading                   : yes
+Acceleration                : cuda
+Unified virtual memory      : yes
+Communications type         : mpi3
+Shared memory allocator     : shmopen
+Shared memory mmap path     : /var/lib/hugetlbfs/global/pagesize-2MB/
+Default precision           : 
+Software FP16 conversion    : yes
+RNG choice                  : sitmo
+GMP                         : yes
+LAPACK                      : no
+FFTW                        : no
+LIME (ILDG support)         : yes
+HDF5                        : no
+build DOXYGEN documentation : no
+----- BUILD FLAGS -------------------------------------
+CXXFLAGS:
+    -I/autofs/nccs-svm1_home1/paboyle/ITT/GridCompile/Grid
+    -O3
+    -ccbin
+mpicxx
+    -gencode
+arch=compute_70,code=sm_70
+    -I/ccs/home/paboyle/prefix/include/
+    -std=c++11
+    -Xcompiler
+    -fno-strict-aliasing
+    --expt-extended-lambda
+    --expt-relaxed-constexpr
+    -Xcompiler
+    -fopenmp
+LDFLAGS:
+    -L/autofs/nccs-svm1_home1/paboyle/ITT/GridCompile/Grid/build-Nc3/Grid
+    -L/ccs/home/paboyle/prefix/lib/
+LIBS:
+    -lz
+    -lcrypto
+    -llime
+    -lmpfr
+    -lgmp
+    -lstdc++
+    -lm
+    -lcuda
+    -lz
+-------------------------------------------------------
