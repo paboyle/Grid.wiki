@@ -1,3 +1,5 @@
+[Interpreting output](https://github.com/paboyle/Grid/wiki/Benchmark_ITT:-Example-output)
+
 # 1. Dirac ITT 2020 Grid Benchmarks
 
 The two Grid based benchmarks for the 2020 Dirac ITT are located in the build directories of the Grid package.
