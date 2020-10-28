@@ -24,6 +24,8 @@ Comparison point     result: 5319045.877 Mflop/s per node
 
 ## Example output (single node of Summit):
 
+This system has 6 V100 GPUs per node
+
 [grid.configure.summary](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.grid.configure.summary)
 
 Invocation:
