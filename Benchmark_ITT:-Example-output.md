@@ -58,4 +58,4 @@ mpirun -np 2 ./Benchmark_ITT --mpi 1.1.1.2 --threads 12
 
 [grid.configure.summary](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/grid.configure.summary)
 
-[Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/1node.log)
+[Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/ITT.1node.log)
