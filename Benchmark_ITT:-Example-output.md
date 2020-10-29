@@ -22,5 +22,21 @@ The result for the single node is 5.319 TF/s
 Comparison point     result: 5319045.877 Mflop/s per node
 ```
 
-## Example output (single node of Summit):
+## Example output (single node of Summit):
 
+This system has 6 V100 GPUs per node
+
+[grid.configure.summary](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.grid.configure.summary)
+
+Invocation:
+```
+jsrun --smpiargs=-gpu --nrs 6 --rs_per_host 6 --tasks_per_rs 1 --cpu_per_rs 6 --gpu_per_rs 1 ./Benchmark_ITT --mpi 1.1.1.6 --shm 2048  
+```
+
+[Single node, 6 GPU, run log (5.3TF/s result).](https://raw.githubusercontent.com/wiki/paboyle/Grid/Summit/Summit.ITT.1node.log)
+
+This log gave the above result. The per node performance drops when more than one node is used.
+Summit has only dual rail EDR, and is network bandwidth limited giving around 1.2 TF/s per node on 8 nodes or more.
+Increased interconnect provision would make sense. 
+
+A100 is expected to perform best with 1:1 ratio of GPU's to 200 Gbit/s interfaces.
