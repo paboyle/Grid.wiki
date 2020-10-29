@@ -40,3 +40,22 @@ Summit has only dual rail EDR, and is network bandwidth limited giving around 1.
 Increased interconnect provision would make sense. 
 
 A100 is expected to perform best with 1:1 ratio of GPU's to 200 Gbit/s interfaces.
+
+## Example output (single node of ICE-XA dual Skylake Silver 4116 (12+12 cores):
+
+Configuration
+```
+../configure --enable-comms=mpi-auto --enable-simd=AVX2 --prefix /home/dp008/dp008/paboyle/prefix-cpu \
+	     CXX=clang++ MPICXX=mpiicpc \
+	     LDFLAGS=-L/home/dp008/dp008/paboyle/prefix/lib/ \
+	     CXXFLAGS="-I/home/dp008/dp008/paboyle/prefix/include/ -std=c++11 -fpermissive" 
+```
+
+Invocation
+```
+mpirun -np 2 ./Benchmark_ITT --mpi 1.1.1.2 --threads 12
+```
+
+[grid.configure.summary](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/grid.configure.summary)
+
+[Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/1node.log)
