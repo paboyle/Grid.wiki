@@ -1,0 +1,83 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Summary of configuration for Grid v0.7.0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----- GIT VERSION -------------------------------------
+commit: 3362f8d
+branch: develop
+date  : 2020-10-14
+----- PLATFORM ----------------------------------------
+architecture (build)        : x86_64
+os (build)                  : linux-gnu
+architecture (target)       : x86_64
+os (target)                 : linux-gnu
+compiler vendor             : clang
+compiler version            : 11.0.0
+----- BUILD OPTIONS -----------------------------------
+Nc                          : 3
+SIMD                        : AVX2
+Threading                   : yes
+Acceleration                : none
+Unified virtual memory      : yes
+Communications type         : mpi3
+Shared memory allocator     : shmopen
+Shared memory mmap path     : /var/lib/hugetlbfs/global/pagesize-2MB/
+Default precision           : 
+Software FP16 conversion    : yes
+RNG choice                  : sitmo
+GMP                         : yes
+LAPACK                      : no
+FFTW                        : yes
+LIME (ILDG support)         : yes
+HDF5                        : yes
+build DOXYGEN documentation : no
+----- BUILD FLAGS -------------------------------------
+CXXFLAGS:
+    -I/tessfs1/home/dp008/dp008/paboyle/ITT/GridCompile/Grid
+    -I/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/include
+    -I/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/include
+    -mavx2
+    -mfma
+    -mf16c
+    -fopenmp
+    -O3
+    -I/home/dp008/dp008/paboyle/prefix/include/
+    -std=c++11
+    -fpermissive
+    -fno-strict-aliasing
+LDFLAGS:
+    -L/tessfs1/home/dp008/dp008/paboyle/ITT/GridCompile/Grid/build-clang/Grid
+    -L/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/lib/release_mt
+    -L/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/lib
+    -L/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/lib/release_mt
+    -L/tessfs1/sw/Intel/parallel_studio_xe_2018.1.038/compilers_and_libraries_2018/linux/mpi/intel64/lib
+    -fopenmp
+    -L/home/dp008/dp008/paboyle/prefix/lib/
+LIBS:
+    -lmpicxx
+    -lmpifort
+    -lmpi
+    -lmpigi
+    -ldl
+    -lrt
+    -lpthread
+    -lmpicxx
+    -lmpifort
+    -lmpi
+    -lmpigi
+    -ldl
+    -lrt
+    -lpthread
+    -lrt
+    -lhdf5_cpp
+    -lz
+    -lcrypto
+    -llime
+    -lfftw3f
+    -lfftw3
+    -lmpfr
+    -lgmp
+    -lstdc++
+    -lm
+    -lz
+    -lhdf5
+-------------------------------------------------------
