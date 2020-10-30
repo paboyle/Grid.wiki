@@ -62,7 +62,7 @@ mpirun -np 2 ./Benchmark_ITT --mpi 1.1.1.2 --threads 12
 
 [Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/ITT.1node.log)
 
-## Rome results from July 2020 DIRAC Hackathon 
+## Rome results from July 2020 DIRAC AMD Hackathon 
 
 We have only had temporary access to dual socket Rome CPU's during a Summer 2020 AMD Hackathon and following weeks.
 Unfortunately this predated the freezing of our Benchmark_ITT. 
