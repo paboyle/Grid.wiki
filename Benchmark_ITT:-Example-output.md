@@ -61,3 +61,12 @@ mpirun -np 2 ./Benchmark_ITT --mpi 1.1.1.2 --threads 12
 231 Gflop/s per node result:
 
 [Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/ITT.1node.log)
+
+## Rome results from July 2020 DIRAC Hackathon 
+
+We have only had temporary access to dual socket Rome CPU's during a Summer 2020 AMD Hackathon and following weeks.
+Unfortunately this predated the freezing of our Benchmark_ITT. 
+
+We benchmarked the nodes using Benchmark_dwf, on a different volume, and the following slides were produced at the time.
+
+[Rome, 2 CPU, 64+64 cores Benchmark_dwf](https://raw.githubusercontent.com/wiki/paboyle/Grid/Rome/Grid_AMDRomeHackathon.pdf)
