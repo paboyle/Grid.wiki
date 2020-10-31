@@ -73,3 +73,5 @@ We benchmarked the nodes using Benchmark_dwf, on a different volume, and the fol
 [Slides (PDF)](https://raw.githubusercontent.com/wiki/paboyle/Grid/Rome/Grid_AMDRomeHackathon.pdf)
 
 The results (up to 1.9 TF/s on a carefully chosen volume) are likely an overestimate of the Benchmark_ITT as the ITT volume is larger and will likely spill from cache residency. We are unable to access appropriate nodes to verify this.
+
+The cache edge is visible in a synthetic benchmark on the above slides page 2.
