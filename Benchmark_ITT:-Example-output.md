@@ -61,3 +61,17 @@ mpirun -np 2 ./Benchmark_ITT --mpi 1.1.1.2 --threads 12
 231 Gflop/s per node result:
 
 [Single node, 2 CPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Tesseract/ITT.1node.log)
+
+## Rome results from July 2020 DIRAC AMD Hackathon 
+
+We have only had temporary access to dual socket Rome CPU's during a Summer 2020 AMD Hackathon and following weeks.
+Unfortunately this predated the freezing of our Benchmark_ITT. 
+
+We benchmarked the nodes using Benchmark_dwf, on a different volume, and the following slides were produced at the time.
+
+**Rome, 2 CPU, 64+64 cores Benchmark_dwf**
+[Slides (PDF)](https://raw.githubusercontent.com/wiki/paboyle/Grid/Rome/Grid_AMDRomeHackathon.pdf)
+
+The results (up to 1.9 TF/s on a carefully chosen volume) are likely an overestimate of the Benchmark_ITT as the ITT volume is larger and will likely spill from cache residency. We are unable to access appropriate nodes to verify this.
+
+The cache edge is visible in a synthetic benchmark on the above slides page 2.
