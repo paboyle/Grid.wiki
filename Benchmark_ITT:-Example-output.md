@@ -75,3 +75,29 @@ We benchmarked the nodes using Benchmark_dwf, on a different volume, and the fol
 The results (up to 1.9 TF/s on a carefully chosen volume) are likely an overestimate of the Benchmark_ITT as the ITT volume is larger and will likely spill from cache residency. We are unable to access appropriate nodes to verify this.
 
 The cache edge is visible in a synthetic benchmark on the above slides page 2.
+
+## Booster results 
+
+From Juelich Booster system single node which has 4 x A100 GPUs per node
+
+Configuration
+```
+MPICXX=mpicxx ../configure \
+       --enable-unified=yes \
+       --enable-accelerator=cuda \
+       --enable-comms=mpi-auto \
+       --enable-simd=GPU \
+       CXX=nvcc \
+       CXXFLAGS="-ccbin g++ -gencode arch=compute_80,code=sm_80 -std=c++14" \
+       LIBS="-lrt -lmpi "
+```
+
+Invocation wrapped in NUMA aware script, carefully matched to lstopo output
+```
+srun -n 4 ./rungrid.sh
+```
+
+[Wapper script rungrid.sh](https://raw.githubusercontent.com/wiki/paboyle/Grid/Booster/rungrid.sh)
+
+
+[Single node, 4 GPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Booster/ITT.4gpu.log)
