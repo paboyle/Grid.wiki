@@ -101,3 +101,67 @@ srun -n 4 ./rungrid.sh
 
 
 [Single node, 4 GPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Booster/ITT.4gpu.log)
+
+### Multinode on Booster and UCX Bugs 
+
+We have been informed that Grid hits issues for multinode GPU running on at least some systems and software versions. We reproduced this on the Booster System at Juelich with UCX v1.8.1 and OpenMPI 4.0.1rc1. At time of writing we have good reason to believe these are issues with the UCX software rather than Grid, but the problem has not been resolved to conclusion.
+
+### Option 1) (ideal solution)
+
+We have been told that 
+```
+LDFLAGS="--cudart shared"
+CXXFLAGS="--cudart shared"
+```
+addresses the issue with UCX. UCX intercepts CUDA calls at runtime to track memory regions, but only with dynamic linking. We have not been able to verify this due to machine availability. This page will be updated when we are able to check this solution.
+
+### Option 2) (short term hack, non-ideal, and not for acceptance)
+
+A work around can be enabled using release DiRAC-ITT-2020-UCX-WORKAROUND, and the current "master" branch at time of writing.
+
+To enable this workaround, on this new release, a good benchmarking projection of the original code can be obtained with 
+```
+../configure \
+	     --enable-unified \
+	     --enable-accelerator=cuda \
+	     --enable-ucx-buggy \
+	     --enable-shm=nvlink \
+	     --enable-comms=mpi-auto \
+	     --disable-comms-threads \
+	     --enable-simd=GPU \
+	     MPICXX=mpicxx \
+	     CXX=nvcc \
+	     CXXFLAGS="-ccbin g++ -gencode arch=compute_80,code=sm_80 -std=c++14" \
+	     LIBS="-lrt -lmpi "
+```
+This avoids offload of loops to to the GPU the are not part of the benchmarks loop, and (apparently) avoids the UCX software bug.
+It does not otherwise change the benchmark result, and it is not worth wasting time trying this version of the code or this configure 
+option if not affected by this bug. However, it must be emphasised that it is **_not_ _acceptable_** for a system to require this work around to operate correctly.
+
+With this work around we have been able to obtain the following 16node benchmark. Non-standard shell variables had to be set both
+for **_correct_** GPU Direct RDMA operation, and also for best performance.
+
+```
+module purge; 
+ml GCC/9.3.0 
+ml OpenMPI/4.1.0rc1 
+ml mpi-settings/CUDA
+export OMPI_MCA_btl=^uct,openib
+export UCX_MEMTYPE_CACHE=n
+export UCX_RNDV_SCHEME=put_zcopy
+export OMP_NUM_THREADS=12
+```
+On A100 best performance is obtained with the 
+```
+--accelerator-threads=4
+```
+runtime flag.
+
+We obtained the following Benchmark_ITT results.
+
+[16 node, 64 GPU, run log.](https://raw.githubusercontent.com/wiki/paboyle/Grid/Booster/ITT.16node.log.bind.zput)
+
+The system is configured to bind MPI processes to NUMA domains, to HFI's via UCX_NET_DEVICES, and to GPU's via CUDA_VISIBLE_DEVICES.
+
+This new release modifies only code that is outside the benchmark loop and is designed to work around a believed UCX issue.
+The original code should operate as intended, and this is considered a temporary measure only.
