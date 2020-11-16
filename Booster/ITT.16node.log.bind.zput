@@ -1,0 +1,1130 @@
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=2 UCX_NET_DEVICES=mlx5_3:1 numactl -m 7 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=3 UCX_NET_DEVICES=mlx5_2:1 numactl -m 5 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=0 UCX_NET_DEVICES=mlx5_1:1 numactl -m 3 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+env CUDA_VISIBLE_DEVICES=1 UCX_NET_DEVICES=mlx5_0:1 numactl -m 1 ./Benchmark_ITT --mpi 2.2.2.8 --grid 32.64.64.64 --shm 2048
+OPENMPI detected
+AcceleratorCudaInit[0]: ========================
+AcceleratorCudaInit[0]: Device Number    : 0
+AcceleratorCudaInit[0]: ========================
+AcceleratorCudaInit[0]: Device identifier: A100-SXM4-40GB
+AcceleratorCudaInit[0]:   totalGlobalMem: 42506321920 
+AcceleratorCudaInit[0]:   managedMemory: 1 
+AcceleratorCudaInit[0]:   isMultiGpuBoard: 0 
+AcceleratorCudaInit[0]:   warpSize: 32 
+AcceleratorCudaInit[0]:   pciBusID: 68 
+AcceleratorCudaInit[0]:   pciDeviceID: 0 
+AcceleratorCudaInit: ================================================
+SharedMemoryMpi:  World communicator of size 64
+SharedMemoryMpi:  Node  communicator of size 4
+OPENMPI detected
+0SharedMemoryMpi:  SharedMemoryMPI.cc acceleratorAllocDevice 2147483648bytes at 0x14e320000000 for comms buffers 
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+
+__|__|__|__|__|__|__|__|__|__|__|__|__|__|__
+__|__|__|__|__|__|__|__|__|__|__|__|__|__|__
+__|_ |  |  |  |  |  |  |  |  |  |  |  | _|__
+__|_                                    _|__
+__|_   GGGG    RRRR    III    DDDD      _|__
+__|_  G        R   R    I     D   D     _|__
+__|_  G        R   R    I     D    D    _|__
+__|_  G  GG    RRRR     I     D    D    _|__
+__|_  G   G    R  R     I     D   D     _|__
+__|_   GGGG    R   R   III    DDDD      _|__
+__|_                                    _|__
+__|__|__|__|__|__|__|__|__|__|__|__|__|__|__
+__|__|__|__|__|__|__|__|__|__|__|__|__|__|__
+  |  |  |  |  |  |  |  |  |  |  |  |  |  |  
+
+
+Copyright (C) 2015 Peter Boyle, Azusa Yamaguchi, Guido Cossu, Antonin Portelli and other authors
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+Current Grid git commit hash=41e28015ae3c86cea5dc41456cff875954837c4e: (HEAD -> master) uncommited changes
+
+Grid : Message : ================================================ 
+Grid : Message : MPI is initialised and logging filters activated 
+Grid : Message : ================================================ 
+Grid : Message : Requested 2147483648 byte stencil comms buffers 
+Grid : Message : MemoryManager::Init() setting up
+Grid : Message : MemoryManager::Init() cache pool for recent allocations: SMALL 32 LARGE 8
+Grid : Message : MemoryManager::Init() Unified memory space
+Grid : Message : MemoryManager::Init() Using cudaMallocManaged
+Grid : Message : 0.951050 s : ==================================================================================
+Grid : Message : 0.951062 s : = Grid is setup to use 1 threads
+Grid : Message : 0.951065 s : ==================================================================================
+Grid : Message : 0.951067 s : Grid Default Decomposition patterns
+Grid : Message : 0.951069 s : 	OpenMP threads : 1
+Grid : Message : 0.951071 s : 	MPI tasks      : 2 2 2 8 
+Grid : Message : 0.951087 s : 	vReal          : 512bits ; 1 2 2 2 
+Grid : Message : 0.951092 s : 	vRealF         : 512bits ; 2 2 2 2 
+Grid : Message : 0.951097 s : 	vRealD         : 512bits ; 1 2 2 2 
+OPENMPI detected
+Grid : Message : 0.951101 s : 	vComplex       : 512bits ; 1 1 2 2 
+Grid : Message : 0.951106 s : 	vComplexF      : 512bits ; 1 2 2 2 
+Grid : Message : 0.951111 s : 	vComplexD      : 512bits ; 1 1 2 2 
+Grid : Message : 0.951115 s : ==================================================================================
+Grid : Message : 0.951120 s : ==================================================================================
+Grid : Message : 0.951123 s :  Wilson dslash 4D vectorised
+Grid : Message : 0.951131 s : ==================================================================================
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+OPENMPI detected
+Grid : Message : 1.199200 s : ==================================================================================
+Grid : Message : 1.200700 s : Benchmark DWF on 8^4 local volume 
+Grid : Message : 1.201000 s : * Nc             : 3
+Grid : Message : 1.201300 s : * Global volume  : 16 16 16 64 
+Grid : Message : 1.201900 s : * Ls             : 1
+Grid : Message : 1.202100 s : * ranks          : 64
+Grid : Message : 1.202400 s : * nodes          : 16
+Grid : Message : 1.202600 s : * ranks/node     : 4
+Grid : Message : 1.202800 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 1.203200 s : * Using 1 threads
+Grid : Message : 1.203500 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 1.120600 s : Initialising RNGs
+Grid : Message : 1.120650 s : Initialising RNG4
+Grid : Message : 1.631560 s : Initialising RNG5
+Grid : Message : 1.125102 s : Initialised RNGs
+Grid : Message : 1.125108 s : Hot config
+Grid : Message : 1.158587 s : Random Fermion
+Grid : Message : 1.164540 s : Fermion Operator
+Grid : Message : 1.207569 s :  Running cases
+Grid : Message : 1.207583 s : ==================================================================================
+Grid : Message : 1.207586 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 1.207588 s : * Using sequential Comms/Compute
+Grid : Message : 1.207590 s : * SINGLE precision 
+Grid : Message : 1.207592 s : ==================================================================================
+Grid : Message : 1.788148 s : Deo FlopsPerSite is 1344
+Grid : Message : 1.788219 s : Deo mflop/s =   159319.1 (9334.0) 63049.7-570099.6
+Grid : Message : 1.788233 s : Deo mflop/s per rank   2489.4
+Grid : Message : 1.788236 s : Deo mflop/s per node   9957.4
+Grid : Message : 1.788240 s : ==================================================================================
+Grid : Message : 1.788243 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 1.788247 s : * Using Overlapped Comms/Compute
+Grid : Message : 1.788252 s : * SINGLE precision 
+Grid : Message : 1.788254 s : ==================================================================================
+Grid : Message : 2.325986 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 2.326025 s : Deo mflop/s =   166838.8 (10329.2) 37802.7-589166.4
+Grid : Message : 2.326031 s : Deo mflop/s per rank   2606.9
+Grid : Message : 2.326034 s : Deo mflop/s per node   10427.4
+Grid : Message : 2.326038 s : ==================================================================================
+Grid : Message : 2.326041 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 2.326044 s : * Using sequential Comms/Compute
+Grid : Message : 2.326047 s : * SINGLE precision 
+Grid : Message : 2.326050 s : ==================================================================================
+Grid : Message : 2.945143 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 2.945184 s : Deo mflop/s =   145141.2 (7314.0) 28267.1-493447.5
+Grid : Message : 2.945190 s : Deo mflop/s per rank   2267.8
+Grid : Message : 2.945193 s : Deo mflop/s per node   9071.3
+Grid : Message : 2.945196 s : ==================================================================================
+Grid : Message : 2.945199 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 2.945202 s : * Using Overlapped Comms/Compute
+Grid : Message : 2.945204 s : * SINGLE precision 
+Grid : Message : 2.945214 s : ==================================================================================
+Grid : Message : 3.585142 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 3.585182 s : Deo mflop/s =   140953.9 (7314.1) 20400.8-434964.9
+Grid : Message : 3.585188 s : Deo mflop/s per rank   2202.4
+Grid : Message : 3.585191 s : Deo mflop/s per node   8809.6
+Grid : Message : 3.585194 s : ==================================================================================
+Grid : Message : 3.585196 s : 8^4 x 1 Deo Best  mflop/s        =   166838.8 ; 10427.4 per node 
+Grid : Message : 3.585205 s : 8^4 x 1 Deo Worst mflop/s        =   140953.9 ; 8809.6 per node 
+Grid : Message : 3.585209 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 3.585212 s : 9957.4 ; 10427.4 ; 9071.3 ; 8809.6 ; 
+Grid : Message : 3.585217 s : ==================================================================================
+Grid : Message : 3.588563 s : ==================================================================================
+Grid : Message : 3.588572 s : Benchmark DWF on 12^4 local volume 
+Grid : Message : 3.588575 s : * Nc             : 3
+Grid : Message : 3.588578 s : * Global volume  : 24 24 24 96 
+Grid : Message : 3.588588 s : * Ls             : 1
+Grid : Message : 3.588591 s : * ranks          : 64
+Grid : Message : 3.588594 s : * nodes          : 16
+Grid : Message : 3.588596 s : * ranks/node     : 4
+Grid : Message : 3.588599 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 3.588603 s : * Using 1 threads
+Grid : Message : 3.588606 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 3.594561 s : Initialising RNGs
+Grid : Message : 3.594565 s : Initialising RNG4
+Grid : Message : 3.853219 s : Initialising RNG5
+Grid : Message : 4.171053 s : Initialised RNGs
+Grid : Message : 4.171060 s : Hot config
+Grid : Message : 4.292371 s : Random Fermion
+Grid : Message : 4.322338 s : Fermion Operator
+Grid : Message : 4.393789 s :  Running cases
+Grid : Message : 4.393817 s : ==================================================================================
+Grid : Message : 4.393821 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 4.393823 s : * Using sequential Comms/Compute
+Grid : Message : 4.393825 s : * SINGLE precision 
+Grid : Message : 4.393827 s : ==================================================================================
+Grid : Message : 4.839763 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 4.839789 s : Deo mflop/s =   1064031.7 (93057.4) 109331.1-3390927.3
+Grid : Message : 4.839795 s : Deo mflop/s per rank   16625.5
+Grid : Message : 4.839798 s : Deo mflop/s per node   66502.0
+Grid : Message : 4.839801 s : ==================================================================================
+Grid : Message : 4.839803 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 4.839806 s : * Using Overlapped Comms/Compute
+Grid : Message : 4.839809 s : * SINGLE precision 
+Grid : Message : 4.839812 s : ==================================================================================
+Grid : Message : 5.206467 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 5.206480 s : Deo mflop/s =   1236991.4 (83962.7) 194252.6-3762927.8
+Grid : Message : 5.206485 s : Deo mflop/s per rank   19328.0
+Grid : Message : 5.206488 s : Deo mflop/s per node   77312.0
+Grid : Message : 5.206491 s : ==================================================================================
+Grid : Message : 5.206493 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 5.206495 s : * Using sequential Comms/Compute
+Grid : Message : 5.206497 s : * SINGLE precision 
+Grid : Message : 5.206499 s : ==================================================================================
+Grid : Message : 5.709645 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 5.709656 s : Deo mflop/s =   904513.3 (53386.4) 165672.3-2570068.8
+Grid : Message : 5.709661 s : Deo mflop/s per rank   14133.0
+Grid : Message : 5.709664 s : Deo mflop/s per node   56532.1
+Grid : Message : 5.709667 s : ==================================================================================
+Grid : Message : 5.709669 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 5.709671 s : * Using Overlapped Comms/Compute
+Grid : Message : 5.709673 s : * SINGLE precision 
+Grid : Message : 5.709675 s : ==================================================================================
+Grid : Message : 6.169071 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 6.169084 s : Deo mflop/s =   988858.5 (36532.1) 464244.6-2365554.1
+Grid : Message : 6.169089 s : Deo mflop/s per rank   15450.9
+Grid : Message : 6.169092 s : Deo mflop/s per node   61803.7
+Grid : Message : 6.169095 s : ==================================================================================
+Grid : Message : 6.169097 s : 12^4 x 1 Deo Best  mflop/s        =   1236991.4 ; 77312.0 per node 
+Grid : Message : 6.169101 s : 12^4 x 1 Deo Worst mflop/s        =   904513.3 ; 56532.1 per node 
+Grid : Message : 6.169105 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 6.169107 s : 66502.0 ; 77312.0 ; 56532.1 ; 61803.7 ; 
+Grid : Message : 6.169113 s : ==================================================================================
+Grid : Message : 6.177422 s : ==================================================================================
+Grid : Message : 6.177431 s : Benchmark DWF on 16^4 local volume 
+Grid : Message : 6.177434 s : * Nc             : 3
+Grid : Message : 6.177436 s : * Global volume  : 32 32 32 128 
+Grid : Message : 6.177445 s : * Ls             : 1
+Grid : Message : 6.177448 s : * ranks          : 64
+Grid : Message : 6.177451 s : * nodes          : 16
+Grid : Message : 6.177453 s : * ranks/node     : 4
+Grid : Message : 6.177456 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 6.177460 s : * Using 1 threads
+Grid : Message : 6.177463 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 6.187897 s : Initialising RNGs
+Grid : Message : 6.187901 s : Initialising RNG4
+Grid : Message : 7.146130 s : Initialising RNG5
+Grid : Message : 8.211430 s : Initialised RNGs
+Grid : Message : 8.211650 s : Hot config
+Grid : Message : 8.371245 s : Random Fermion
+Grid : Message : 8.465053 s : Fermion Operator
+Grid : Message : 8.648274 s :  Running cases
+Grid : Message : 8.648304 s : ==================================================================================
+Grid : Message : 8.648308 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 8.648310 s : * Using sequential Comms/Compute
+Grid : Message : 8.648312 s : * SINGLE precision 
+Grid : Message : 8.648314 s : ==================================================================================
+Grid : Message : 9.680150 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 9.680430 s : Deo mflop/s =   3653139.3 (389633.9) 328543.2-10636121.8
+Grid : Message : 9.680490 s : Deo mflop/s per rank   57080.3
+Grid : Message : 9.680520 s : Deo mflop/s per node   228321.2
+Grid : Message : 9.680550 s : ==================================================================================
+Grid : Message : 9.680580 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 9.680610 s : * Using Overlapped Comms/Compute
+Grid : Message : 9.680640 s : * SINGLE precision 
+Grid : Message : 9.680670 s : ==================================================================================
+Grid : Message : 9.466887 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 9.466898 s : Deo mflop/s =   3600987.7 (235566.5) 498421.3-10324440.6
+Grid : Message : 9.466903 s : Deo mflop/s per rank   56265.4
+Grid : Message : 9.466906 s : Deo mflop/s per node   225061.7
+Grid : Message : 9.466909 s : ==================================================================================
+Grid : Message : 9.466911 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 9.466913 s : * Using sequential Comms/Compute
+Grid : Message : 9.466915 s : * SINGLE precision 
+Grid : Message : 9.466917 s : ==================================================================================
+Grid : Message : 9.944443 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 9.944455 s : Deo mflop/s =   3013536.0 (103923.7) 1374913.3-6841194.9
+Grid : Message : 9.944460 s : Deo mflop/s per rank   47086.5
+Grid : Message : 9.944463 s : Deo mflop/s per node   188346.0
+Grid : Message : 9.944466 s : ==================================================================================
+Grid : Message : 9.944468 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 9.944470 s : * Using Overlapped Comms/Compute
+Grid : Message : 9.944472 s : * SINGLE precision 
+Grid : Message : 9.944474 s : ==================================================================================
+Grid : Message : 10.442564 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 10.442579 s : Deo mflop/s =   2889403.1 (102130.3) 1163257.2-6319668.8
+Grid : Message : 10.442585 s : Deo mflop/s per rank   45146.9
+Grid : Message : 10.442588 s : Deo mflop/s per node   180587.7
+Grid : Message : 10.442591 s : ==================================================================================
+Grid : Message : 10.442594 s : 16^4 x 1 Deo Best  mflop/s        =   3653139.3 ; 228321.2 per node 
+Grid : Message : 10.442598 s : 16^4 x 1 Deo Worst mflop/s        =   2889403.1 ; 180587.7 per node 
+Grid : Message : 10.442602 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 10.442605 s : 228321.2 ; 225061.7 ; 188346.0 ; 180587.7 ; 
+Grid : Message : 10.442610 s : ==================================================================================
+Grid : Message : 10.465692 s : ==================================================================================
+Grid : Message : 10.465720 s : Benchmark DWF on 24^4 local volume 
+Grid : Message : 10.465723 s : * Nc             : 3
+Grid : Message : 10.465725 s : * Global volume  : 48 48 48 192 
+Grid : Message : 10.465736 s : * Ls             : 1
+Grid : Message : 10.465738 s : * ranks          : 64
+Grid : Message : 10.465741 s : * nodes          : 16
+Grid : Message : 10.465743 s : * ranks/node     : 4
+Grid : Message : 10.465749 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 10.465753 s : * Using 1 threads
+Grid : Message : 10.465756 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 10.478850 s : Initialising RNGs
+Grid : Message : 10.478854 s : Initialising RNG4
+Grid : Message : 14.672777 s : Initialising RNG5
+Grid : Message : 19.818006 s : Initialised RNGs
+Grid : Message : 19.818029 s : Hot config
+Grid : Message : 21.647329 s : Random Fermion
+Grid : Message : 22.128940 s : Fermion Operator
+Grid : Message : 23.401650 s :  Running cases
+Grid : Message : 23.401682 s : ==================================================================================
+Grid : Message : 23.401686 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 23.401688 s : * Using sequential Comms/Compute
+Grid : Message : 23.401690 s : * SINGLE precision 
+Grid : Message : 23.401692 s : ==================================================================================
+Grid : Message : 23.774201 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 23.774226 s : Deo mflop/s =   21596498.0 (975518.2) 1645602.8-30040046.8
+Grid : Message : 23.774232 s : Deo mflop/s per rank   337445.3
+Grid : Message : 23.774235 s : Deo mflop/s per node   1349781.1
+Grid : Message : 23.774238 s : ==================================================================================
+Grid : Message : 23.774241 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 23.774244 s : * Using Overlapped Comms/Compute
+Grid : Message : 23.774247 s : * SINGLE precision 
+Grid : Message : 23.774249 s : ==================================================================================
+Grid : Message : 24.583990 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 24.584110 s : Deo mflop/s =   25662693.6 (2174833.6) 1602360.7-37158912.0
+Grid : Message : 24.584160 s : Deo mflop/s per rank   400979.6
+Grid : Message : 24.584190 s : Deo mflop/s per node   1603918.3
+Grid : Message : 24.584220 s : ==================================================================================
+Grid : Message : 24.584240 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 24.584260 s : * Using sequential Comms/Compute
+Grid : Message : 24.584280 s : * SINGLE precision 
+Grid : Message : 24.584300 s : ==================================================================================
+Grid : Message : 24.425225 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 24.425236 s : Deo mflop/s =   19850729.8 (599789.2) 3137427.9-27706839.2
+Grid : Message : 24.425241 s : Deo mflop/s per rank   310167.7
+Grid : Message : 24.425244 s : Deo mflop/s per node   1240670.6
+Grid : Message : 24.425247 s : ==================================================================================
+Grid : Message : 24.425249 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 24.425251 s : * Using Overlapped Comms/Compute
+Grid : Message : 24.425253 s : * SINGLE precision 
+Grid : Message : 24.425255 s : ==================================================================================
+Grid : Message : 24.806707 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 24.806718 s : Deo mflop/s =   19067922.5 (570926.5) 3295386.2-26473139.5
+Grid : Message : 24.806723 s : Deo mflop/s per rank   297936.3
+Grid : Message : 24.806726 s : Deo mflop/s per node   1191745.2
+Grid : Message : 24.806729 s : ==================================================================================
+Grid : Message : 24.806731 s : 24^4 x 1 Deo Best  mflop/s        =   25662693.6 ; 1603918.3 per node 
+Grid : Message : 24.806735 s : 24^4 x 1 Deo Worst mflop/s        =   19067922.5 ; 1191745.2 per node 
+Grid : Message : 24.806739 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 24.806741 s : 1349781.1 ; 1603918.3 ; 1240670.6 ; 1191745.2 ; 
+Grid : Message : 24.806747 s : ==================================================================================
+Grid : Message : 24.906490 s : ==================================================================================
+Grid : Message : 24.906519 s : Benchmark DWF on 32^4 local volume 
+Grid : Message : 24.906522 s : * Nc             : 3
+Grid : Message : 24.906524 s : * Global volume  : 64 64 64 256 
+Grid : Message : 24.906536 s : * Ls             : 1
+Grid : Message : 24.906538 s : * ranks          : 64
+Grid : Message : 24.906541 s : * nodes          : 16
+Grid : Message : 24.906544 s : * ranks/node     : 4
+Grid : Message : 24.906547 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 24.906552 s : * Using 1 threads
+Grid : Message : 24.906555 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 24.928219 s : Initialising RNGs
+Grid : Message : 24.928223 s : Initialising RNG4
+Grid : Message : 38.232556 s : Initialising RNG5
+Grid : Message : 54.515254 s : Initialised RNGs
+Grid : Message : 54.515278 s : Hot config
+Grid : Message : 60.708022 s : Random Fermion
+Grid : Message : 62.245911 s : Fermion Operator
+Grid : Message : 65.822849 s :  Running cases
+Grid : Message : 65.822882 s : ==================================================================================
+Grid : Message : 65.822886 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 65.822888 s : * Using sequential Comms/Compute
+Grid : Message : 65.822890 s : * SINGLE precision 
+Grid : Message : 65.822892 s : ==================================================================================
+Grid : Message : 66.647494 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 66.647522 s : Deo mflop/s =   30609747.0 (894602.9) 4781800.1-39112885.2
+Grid : Message : 66.647528 s : Deo mflop/s per rank   478277.3
+Grid : Message : 66.647531 s : Deo mflop/s per node   1913109.2
+Grid : Message : 66.647534 s : ==================================================================================
+Grid : Message : 66.647536 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 66.647539 s : * Using Overlapped Comms/Compute
+Grid : Message : 66.647542 s : * SINGLE precision 
+Grid : Message : 66.647544 s : ==================================================================================
+Grid : Message : 67.253241 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 67.253253 s : Deo mflop/s =   38146227.4 (985152.4) 7911781.9-52499600.2
+Grid : Message : 67.253258 s : Deo mflop/s per rank   596034.8
+Grid : Message : 67.253261 s : Deo mflop/s per node   2384139.2
+Grid : Message : 67.253264 s : ==================================================================================
+Grid : Message : 67.253267 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 67.253269 s : * Using sequential Comms/Compute
+Grid : Message : 67.253271 s : * SINGLE precision 
+Grid : Message : 67.253273 s : ==================================================================================
+Grid : Message : 68.401000 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 68.402200 s : Deo mflop/s =   30811940.1 (377921.8) 9689977.8-38347922.3
+Grid : Message : 68.403300 s : Deo mflop/s per rank   481436.6
+Grid : Message : 68.403600 s : Deo mflop/s per node   1925746.3
+Grid : Message : 68.403900 s : ==================================================================================
+Grid : Message : 68.404200 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 68.404400 s : * Using Overlapped Comms/Compute
+Grid : Message : 68.404700 s : * SINGLE precision 
+Grid : Message : 68.405000 s : ==================================================================================
+Grid : Message : 68.761409 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 68.761423 s : Deo mflop/s =   30355414.0 (348153.2) 9797340.1-37643703.3
+Grid : Message : 68.761428 s : Deo mflop/s per rank   474303.3
+Grid : Message : 68.761431 s : Deo mflop/s per node   1897213.4
+Grid : Message : 68.761434 s : ==================================================================================
+Grid : Message : 68.761436 s : 32^4 x 1 Deo Best  mflop/s        =   38146227.4 ; 2384139.2 per node 
+Grid : Message : 68.761440 s : 32^4 x 1 Deo Worst mflop/s        =   30355414.0 ; 1897213.4 per node 
+Grid : Message : 68.761444 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 68.761446 s : 1913109.2 ; 2384139.2 ; 1925746.3 ; 1897213.4 ; 
+Grid : Message : 68.761451 s : ==================================================================================
+Grid : Message : 69.458430 s : ==================================================================================
+Grid : Message : 69.458760 s :  Domain wall dslash 4D vectorised
+Grid : Message : 69.458790 s : ==================================================================================
+Grid : Message : 69.601860 s : ==================================================================================
+Grid : Message : 69.601950 s : Benchmark DWF on 8^4 local volume 
+Grid : Message : 69.601980 s : * Nc             : 3
+Grid : Message : 69.602010 s : * Global volume  : 16 16 16 64 
+Grid : Message : 69.602130 s : * Ls             : 12
+Grid : Message : 69.602160 s : * ranks          : 64
+Grid : Message : 69.602190 s : * nodes          : 16
+Grid : Message : 69.602220 s : * ranks/node     : 4
+Grid : Message : 69.602250 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 69.602300 s : * Using 1 threads
+Grid : Message : 69.602330 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 69.703360 s : Initialising RNGs
+Grid : Message : 69.703400 s : Initialising RNG4
+Grid : Message : 69.120659 s : Initialising RNG5
+Grid : Message : 69.864675 s : Initialised RNGs
+Grid : Message : 69.864686 s : Hot config
+Grid : Message : 69.902891 s : Random Fermion
+Grid : Message : 69.972805 s : Fermion Operator
+Grid : Message : 70.113830 s :  Running cases
+Grid : Message : 70.114110 s : ==================================================================================
+Grid : Message : 70.114150 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 70.114180 s : * Using sequential Comms/Compute
+Grid : Message : 70.114200 s : * SINGLE precision 
+Grid : Message : 70.114220 s : ==================================================================================
+Grid : Message : 70.379264 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 70.379290 s : Deo mflop/s =   3102077.3 (226364.5) 528879.0-8489675.6
+Grid : Message : 70.379296 s : Deo mflop/s per rank   48470.0
+Grid : Message : 70.379299 s : Deo mflop/s per node   193879.8
+Grid : Message : 70.379302 s : ==================================================================================
+Grid : Message : 70.379304 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 70.379306 s : * Using Overlapped Comms/Compute
+Grid : Message : 70.379309 s : * SINGLE precision 
+Grid : Message : 70.379312 s : ==================================================================================
+Grid : Message : 70.737019 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 70.737031 s : Deo mflop/s =   3012694.2 (349658.2) 251329.1-9271619.4
+Grid : Message : 70.737036 s : Deo mflop/s per rank   47073.3
+Grid : Message : 70.737039 s : Deo mflop/s per node   188293.4
+Grid : Message : 70.737042 s : ==================================================================================
+Grid : Message : 70.737044 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 70.737046 s : * Using sequential Comms/Compute
+Grid : Message : 70.737048 s : * SINGLE precision 
+Grid : Message : 70.737050 s : ==================================================================================
+Grid : Message : 71.195520 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 71.195532 s : Deo mflop/s =   2357974.9 (90416.6) 1293714.3-5744372.9
+Grid : Message : 71.195537 s : Deo mflop/s per rank   36843.4
+Grid : Message : 71.195540 s : Deo mflop/s per node   147373.4
+Grid : Message : 71.195543 s : ==================================================================================
+Grid : Message : 71.195545 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 71.195547 s : * Using Overlapped Comms/Compute
+Grid : Message : 71.195549 s : * SINGLE precision 
+Grid : Message : 71.195551 s : ==================================================================================
+Grid : Message : 71.691645 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 71.691658 s : Deo mflop/s =   2174162.2 (107201.5) 254353.2-4575604.4
+Grid : Message : 71.691663 s : Deo mflop/s per rank   33971.3
+Grid : Message : 71.691666 s : Deo mflop/s per node   135885.1
+Grid : Message : 71.691669 s : ==================================================================================
+Grid : Message : 71.691671 s : 8^4 x 12 Deo Best  mflop/s        =   3102077.3 ; 193879.8 per node 
+Grid : Message : 71.691675 s : 8^4 x 12 Deo Worst mflop/s        =   2174162.2 ; 135885.1 per node 
+Grid : Message : 71.691679 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 71.691681 s : 193879.8 ; 188293.4 ; 147373.4 ; 135885.1 ; 
+Grid : Message : 71.691686 s : ==================================================================================
+Grid : Message : 71.704705 s : ==================================================================================
+Grid : Message : 71.704715 s : Benchmark DWF on 12^4 local volume 
+Grid : Message : 71.704718 s : * Nc             : 3
+Grid : Message : 71.704720 s : * Global volume  : 24 24 24 96 
+Grid : Message : 71.704729 s : * Ls             : 12
+Grid : Message : 71.704731 s : * ranks          : 64
+Grid : Message : 71.704734 s : * nodes          : 16
+Grid : Message : 71.704736 s : * ranks/node     : 4
+Grid : Message : 71.704738 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 71.704742 s : * Using 1 threads
+Grid : Message : 71.704745 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 71.713825 s : Initialising RNGs
+Grid : Message : 71.713829 s : Initialising RNG4
+Grid : Message : 71.971904 s : Initialising RNG5
+Grid : Message : 75.770467 s : Initialised RNGs
+Grid : Message : 75.770490 s : Hot config
+Grid : Message : 75.892796 s : Random Fermion
+Grid : Message : 76.249557 s : Fermion Operator
+Grid : Message : 76.379285 s :  Running cases
+Grid : Message : 76.379317 s : ==================================================================================
+Grid : Message : 76.379321 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 76.379323 s : * Using sequential Comms/Compute
+Grid : Message : 76.379325 s : * SINGLE precision 
+Grid : Message : 76.379327 s : ==================================================================================
+Grid : Message : 76.733731 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 76.733758 s : Deo mflop/s =   16418134.1 (449257.0) 2050932.7-21974880.2
+Grid : Message : 76.733764 s : Deo mflop/s per rank   256533.3
+Grid : Message : 76.733767 s : Deo mflop/s per node   1026133.4
+Grid : Message : 76.733770 s : ==================================================================================
+Grid : Message : 76.733772 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 76.733775 s : * Using Overlapped Comms/Compute
+Grid : Message : 76.733778 s : * SINGLE precision 
+Grid : Message : 76.733780 s : ==================================================================================
+Grid : Message : 77.408980 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 77.409100 s : Deo mflop/s =   17771117.0 (1204283.2) 1256813.5-26555252.2
+Grid : Message : 77.409150 s : Deo mflop/s per rank   277673.7
+Grid : Message : 77.409180 s : Deo mflop/s per node   1110694.8
+Grid : Message : 77.409210 s : ==================================================================================
+Grid : Message : 77.409240 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 77.409260 s : * Using sequential Comms/Compute
+Grid : Message : 77.409280 s : * SINGLE precision 
+Grid : Message : 77.409300 s : ==================================================================================
+Grid : Message : 77.526470 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 77.526481 s : Deo mflop/s =   11202824.2 (891477.4) 1528605.4-20078361.5
+Grid : Message : 77.526487 s : Deo mflop/s per rank   175044.1
+Grid : Message : 77.526490 s : Deo mflop/s per node   700176.5
+Grid : Message : 77.526493 s : ==================================================================================
+Grid : Message : 77.526495 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 77.526497 s : * Using Overlapped Comms/Compute
+Grid : Message : 77.526499 s : * SINGLE precision 
+Grid : Message : 77.526501 s : ==================================================================================
+Grid : Message : 78.993820 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 78.993940 s : Deo mflop/s =   9566320.9 (822499.9) 1640871.9-19042289.4
+Grid : Message : 78.993990 s : Deo mflop/s per rank   149473.8
+Grid : Message : 78.994020 s : Deo mflop/s per node   597895.1
+Grid : Message : 78.994050 s : ==================================================================================
+Grid : Message : 78.994070 s : 12^4 x 12 Deo Best  mflop/s        =   17771117.0 ; 1110694.8 per node 
+Grid : Message : 78.994110 s : 12^4 x 12 Deo Worst mflop/s        =   9566320.9 ; 597895.1 per node 
+Grid : Message : 78.994150 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 78.994170 s : 1026133.4 ; 1110694.8 ; 700176.5 ; 597895.1 ; 
+Grid : Message : 78.994240 s : ==================================================================================
+Grid : Message : 78.134913 s : ==================================================================================
+Grid : Message : 78.134951 s : Benchmark DWF on 16^4 local volume 
+Grid : Message : 78.134954 s : * Nc             : 3
+Grid : Message : 78.134956 s : * Global volume  : 32 32 32 128 
+Grid : Message : 78.134968 s : * Ls             : 12
+Grid : Message : 78.134970 s : * ranks          : 64
+Grid : Message : 78.134973 s : * nodes          : 16
+Grid : Message : 78.134975 s : * ranks/node     : 4
+Grid : Message : 78.134980 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 78.134984 s : * Using 1 threads
+Grid : Message : 78.134987 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 78.146571 s : Initialising RNGs
+Grid : Message : 78.146575 s : Initialising RNG4
+Grid : Message : 78.971890 s : Initialising RNG5
+Grid : Message : 91.548090 s : Initialised RNGs
+Grid : Message : 91.548340 s : Hot config
+Grid : Message : 91.404494 s : Random Fermion
+Grid : Message : 92.579317 s : Fermion Operator
+Grid : Message : 92.943523 s :  Running cases
+Grid : Message : 92.943554 s : ==================================================================================
+Grid : Message : 92.943558 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 92.943560 s : * Using sequential Comms/Compute
+Grid : Message : 92.943562 s : * SINGLE precision 
+Grid : Message : 92.943564 s : ==================================================================================
+Grid : Message : 93.624525 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 93.624552 s : Deo mflop/s =   26418047.3 (864449.1) 3410250.8-33924641.4
+Grid : Message : 93.624558 s : Deo mflop/s per rank   412782.0
+Grid : Message : 93.624561 s : Deo mflop/s per node   1651128.0
+Grid : Message : 93.624564 s : ==================================================================================
+Grid : Message : 93.624567 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 93.624570 s : * Using Overlapped Comms/Compute
+Grid : Message : 93.624573 s : * SINGLE precision 
+Grid : Message : 93.624575 s : ==================================================================================
+Grid : Message : 94.146466 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 94.146478 s : Deo mflop/s =   33056162.8 (1376888.4) 3936095.4-43812004.5
+Grid : Message : 94.146483 s : Deo mflop/s per rank   516502.5
+Grid : Message : 94.146486 s : Deo mflop/s per node   2066010.2
+Grid : Message : 94.146489 s : ==================================================================================
+Grid : Message : 94.146492 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 94.146494 s : * Using sequential Comms/Compute
+Grid : Message : 94.146496 s : * SINGLE precision 
+Grid : Message : 94.146498 s : ==================================================================================
+Grid : Message : 94.814982 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 94.814995 s : Deo mflop/s =   25832115.8 (372758.9) 8789726.5-32397382.6
+Grid : Message : 94.815000 s : Deo mflop/s per rank   403626.8
+Grid : Message : 94.815003 s : Deo mflop/s per node   1614507.2
+Grid : Message : 94.815006 s : ==================================================================================
+Grid : Message : 94.815009 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 94.815011 s : * Using Overlapped Comms/Compute
+Grid : Message : 94.815013 s : * SINGLE precision 
+Grid : Message : 94.815015 s : ==================================================================================
+Grid : Message : 95.509316 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 95.509327 s : Deo mflop/s =   24851884.1 (318791.4) 7652232.5-30832149.0
+Grid : Message : 95.509332 s : Deo mflop/s per rank   388310.7
+Grid : Message : 95.509335 s : Deo mflop/s per node   1553242.8
+Grid : Message : 95.509338 s : ==================================================================================
+Grid : Message : 95.509340 s : 16^4 x 12 Deo Best  mflop/s        =   33056162.8 ; 2066010.2 per node 
+Grid : Message : 95.509344 s : 16^4 x 12 Deo Worst mflop/s        =   24851884.1 ; 1553242.8 per node 
+Grid : Message : 95.509348 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 95.509351 s : 1651128.0 ; 2066010.2 ; 1614507.2 ; 1553242.8 ; 
+Grid : Message : 95.509357 s : ==================================================================================
+Grid : Message : 95.614110 s : ==================================================================================
+Grid : Message : 95.614141 s : Benchmark DWF on 24^4 local volume 
+Grid : Message : 95.614144 s : * Nc             : 3
+Grid : Message : 95.614146 s : * Global volume  : 48 48 48 192 
+Grid : Message : 95.614159 s : * Ls             : 12
+Grid : Message : 95.614162 s : * ranks          : 64
+Grid : Message : 95.614165 s : * nodes          : 16
+Grid : Message : 95.614170 s : * ranks/node     : 4
+Grid : Message : 95.614173 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 95.614177 s : * Using 1 threads
+Grid : Message : 95.614180 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 95.644897 s : Initialising RNGs
+Grid : Message : 95.644901 s : Initialising RNG4
+Grid : Message : 99.837679 s : Initialising RNG5
+Grid : Message : 161.577721 s : Initialised RNGs
+Grid : Message : 161.577745 s : Hot config
+Grid : Message : 163.507746 s : Random Fermion
+Grid : Message : 169.415951 s : Fermion Operator
+Grid : Message : 171.697732 s :  Running cases
+Grid : Message : 171.697764 s : ==================================================================================
+Grid : Message : 171.697768 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 171.697771 s : * Using sequential Comms/Compute
+Grid : Message : 171.697773 s : * SINGLE precision 
+Grid : Message : 171.697775 s : ==================================================================================
+Grid : Message : 173.620788 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 173.620820 s : Deo mflop/s =   47484741.0 (460987.6) 15220290.4-52347375.9
+Grid : Message : 173.620826 s : Deo mflop/s per rank   741949.1
+Grid : Message : 173.620829 s : Deo mflop/s per node   2967796.3
+Grid : Message : 173.620832 s : ==================================================================================
+Grid : Message : 173.620835 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 173.620838 s : * Using Overlapped Comms/Compute
+Grid : Message : 173.620840 s : * SINGLE precision 
+Grid : Message : 173.620843 s : ==================================================================================
+Grid : Message : 174.952945 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 174.952959 s : Deo mflop/s =   65518897.7 (734782.4) 24471668.8-73868967.4
+Grid : Message : 174.952965 s : Deo mflop/s per rank   1023732.8
+Grid : Message : 174.952968 s : Deo mflop/s per node   4094931.1
+Grid : Message : 174.952971 s : ==================================================================================
+Grid : Message : 174.952973 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 174.952976 s : * Using sequential Comms/Compute
+Grid : Message : 174.952978 s : * SINGLE precision 
+Grid : Message : 174.952980 s : ==================================================================================
+Grid : Message : 176.830332 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 176.830345 s : Deo mflop/s =   46517664.4 (220133.4) 25397251.0-51342808.5
+Grid : Message : 176.830350 s : Deo mflop/s per rank   726838.5
+Grid : Message : 176.830353 s : Deo mflop/s per node   2907354.0
+Grid : Message : 176.830356 s : ==================================================================================
+Grid : Message : 176.830358 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 176.830360 s : * Using Overlapped Comms/Compute
+Grid : Message : 176.830362 s : * SINGLE precision 
+Grid : Message : 176.830364 s : ==================================================================================
+Grid : Message : 178.807273 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 178.807290 s : Deo mflop/s =   44195512.9 (235068.5) 23559200.1-49274321.3
+Grid : Message : 178.807295 s : Deo mflop/s per rank   690554.9
+Grid : Message : 178.807298 s : Deo mflop/s per node   2762219.6
+Grid : Message : 178.807301 s : ==================================================================================
+Grid : Message : 178.807303 s : 24^4 x 12 Deo Best  mflop/s        =   65518897.7 ; 4094931.1 per node 
+Grid : Message : 178.807307 s : 24^4 x 12 Deo Worst mflop/s        =   44195512.9 ; 2762219.6 per node 
+Grid : Message : 178.807311 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 178.807314 s : 2967796.3 ; 4094931.1 ; 2907354.0 ; 2762219.6 ; 
+Grid : Message : 178.807319 s : ==================================================================================
+Grid : Message : 179.326265 s : ==================================================================================
+Grid : Message : 179.326292 s : Benchmark DWF on 32^4 local volume 
+Grid : Message : 179.326295 s : * Nc             : 3
+Grid : Message : 179.326297 s : * Global volume  : 64 64 64 256 
+Grid : Message : 179.326310 s : * Ls             : 12
+Grid : Message : 179.326313 s : * ranks          : 64
+Grid : Message : 179.326316 s : * nodes          : 16
+Grid : Message : 179.326319 s : * ranks/node     : 4
+Grid : Message : 179.326323 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 179.326327 s : * Using 1 threads
+Grid : Message : 179.326330 s : ==================================================================================
+tmp Grid
+delete tmp Grid
+Grid : Message : 179.413437 s : Initialising RNGs
+Grid : Message : 179.413441 s : Initialising RNG4
+Grid : Message : 192.701182 s : Initialising RNG5
+Grid : Message : 387.702713 s : Initialised RNGs
+Grid : Message : 387.702737 s : Hot config
+Grid : Message : 393.773597 s : Random Fermion
+Grid : Message : 412.423794 s : Fermion Operator
+Grid : Message : 420.142537 s :  Running cases
+Grid : Message : 420.142569 s : ==================================================================================
+Grid : Message : 420.142573 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 420.142576 s : * Using sequential Comms/Compute
+Grid : Message : 420.142579 s : * SINGLE precision 
+Grid : Message : 420.142581 s : ==================================================================================
+Grid : Message : 424.738238 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 424.738270 s : Deo mflop/s =   63292226.6 (147404.8) 46013594.0-65532317.7
+Grid : Message : 424.738276 s : Deo mflop/s per rank   988941.0
+Grid : Message : 424.738279 s : Deo mflop/s per node   3955764.2
+Grid : Message : 424.738282 s : ==================================================================================
+Grid : Message : 424.738285 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 424.738288 s : * Using Overlapped Comms/Compute
+Grid : Message : 424.738290 s : * SINGLE precision 
+Grid : Message : 424.738293 s : ==================================================================================
+Grid : Message : 427.728154 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 427.728172 s : Deo mflop/s =   92301746.7 (413773.1) 52673338.5-95629241.8
+Grid : Message : 427.728178 s : Deo mflop/s per rank   1442214.8
+Grid : Message : 427.728181 s : Deo mflop/s per node   5768859.2
+Grid : Message : 427.728184 s : ==================================================================================
+Grid : Message : 427.728186 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 427.728188 s : * Using sequential Comms/Compute
+Grid : Message : 427.728190 s : * SINGLE precision 
+Grid : Message : 427.728192 s : ==================================================================================
+Grid : Message : 432.203645 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 432.203663 s : Deo mflop/s =   61672632.5 (62651.7) 56809351.2-64355557.1
+Grid : Message : 432.203669 s : Deo mflop/s per rank   963634.9
+Grid : Message : 432.203672 s : Deo mflop/s per node   3854539.5
+Grid : Message : 432.203675 s : ==================================================================================
+Grid : Message : 432.203677 s : * Using GENERIC Nc WilsonKernels
+Grid : Message : 432.203679 s : * Using Overlapped Comms/Compute
+Grid : Message : 432.203682 s : * SINGLE precision 
+Grid : Message : 432.203684 s : ==================================================================================
+Grid : Message : 436.912758 s : Deo FlopsPerSite is 1344.0
+Grid : Message : 436.912775 s : Deo mflop/s =   58649273.6 (117024.2) 37025580.1-61121061.6
+Grid : Message : 436.912780 s : Deo mflop/s per rank   916394.9
+Grid : Message : 436.912783 s : Deo mflop/s per node   3665579.6
+Grid : Message : 436.912786 s : ==================================================================================
+Grid : Message : 436.912788 s : 32^4 x 12 Deo Best  mflop/s        =   92301746.7 ; 5768859.2 per node 
+Grid : Message : 436.912796 s : 32^4 x 12 Deo Worst mflop/s        =   58649273.6 ; 3665579.6 per node 
+Grid : Message : 436.912800 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 436.912802 s : 3955764.2 ; 5768859.2 ; 3854539.5 ; 3665579.6 ; 
+Grid : Message : 436.912809 s : ==================================================================================
+Grid : Message : 438.451018 s : ==================================================================================
+Grid : Message : 438.451051 s :  Improved Staggered dslash 4D vectorised
+Grid : Message : 438.451054 s : ==================================================================================
+Grid : Message : 438.533916 s : ==================================================================================
+Grid : Message : 438.533924 s : Benchmark ImprovedStaggered on 8^4 local volume 
+Grid : Message : 438.533927 s : * Global volume  : 16 16 16 64 
+Grid : Message : 438.533940 s : * ranks          : 64
+Grid : Message : 438.533943 s : * nodes          : 16
+Grid : Message : 438.533946 s : * ranks/node     : 4
+Grid : Message : 438.533949 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 438.533953 s : * Using 1 threads
+Grid : Message : 438.533956 s : ==================================================================================
+Grid : Message : 438.589033 s : Initialised RNGs
+Grid : Message : 438.789646 s : ==================================================================================
+Grid : Message : 438.789671 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 438.789674 s : * Using sequential Comms/Compute
+Grid : Message : 438.789676 s : * SINGLE precision 
+Grid : Message : 438.789678 s : ==================================================================================
+Grid : Message : 440.302210 s : Deo mflop/s =   63882.4 (2170.6) 35527.1-196351.0
+Grid : Message : 440.302670 s : Deo mflop/s per rank   998.2
+Grid : Message : 440.302710 s : Deo mflop/s per node   3992.6
+Grid : Message : 440.302740 s : ==================================================================================
+Grid : Message : 440.302770 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 440.302790 s : * Using Overlapped Comms/Compute
+Grid : Message : 440.302820 s : * SINGLE precision 
+Grid : Message : 440.302840 s : ==================================================================================
+Grid : Message : 441.238843 s : Deo mflop/s =   63525.8 (1204.8) 35169.4-112853.9
+Grid : Message : 441.238887 s : Deo mflop/s per rank   992.6
+Grid : Message : 441.238891 s : Deo mflop/s per node   3970.4
+Grid : Message : 441.238894 s : ==================================================================================
+Grid : Message : 441.238897 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 441.238899 s : * Using sequential Comms/Compute
+Grid : Message : 441.238901 s : * SINGLE precision 
+Grid : Message : 441.238903 s : ==================================================================================
+Grid : Message : 442.676608 s : Deo mflop/s =   53193.2 (688.0) 16625.2-85345.7
+Grid : Message : 442.676651 s : Deo mflop/s per rank   831.1
+Grid : Message : 442.676655 s : Deo mflop/s per node   3324.6
+Grid : Message : 442.676658 s : ==================================================================================
+Grid : Message : 442.676661 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 442.676663 s : * Using Overlapped Comms/Compute
+Grid : Message : 442.676665 s : * SINGLE precision 
+Grid : Message : 442.676667 s : ==================================================================================
+Grid : Message : 444.188529 s : Deo mflop/s =   50690.8 (629.8) 16608.6-80454.5
+Grid : Message : 444.188572 s : Deo mflop/s per rank   792.0
+Grid : Message : 444.188576 s : Deo mflop/s per node   3168.2
+Grid : Message : 444.188579 s : ==================================================================================
+Grid : Message : 444.188582 s : 8^4  Deo Best  mflop/s        =   63882.4 ; 3992.6 per node 
+Grid : Message : 444.188586 s : 8^4  Deo Worst mflop/s        =   50690.8 ; 3168.2 per node 
+Grid : Message : 444.188590 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 444.188592 s : 3992.6 ; 3970.4 ; 3324.6 ; 3168.2 ; 
+Grid : Message : 444.188597 s : ==================================================================================
+Grid : Message : 444.191478 s : ==================================================================================
+Grid : Message : 444.191486 s : Benchmark ImprovedStaggered on 12^4 local volume 
+Grid : Message : 444.191489 s : * Global volume  : 24 24 24 96 
+Grid : Message : 444.191499 s : * ranks          : 64
+Grid : Message : 444.191501 s : * nodes          : 16
+Grid : Message : 444.191504 s : * ranks/node     : 4
+Grid : Message : 444.191507 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 444.191511 s : * Using 1 threads
+Grid : Message : 444.191514 s : ==================================================================================
+Grid : Message : 444.451570 s : Initialised RNGs
+Grid : Message : 444.808101 s : ==================================================================================
+Grid : Message : 444.808130 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 444.808133 s : * Using sequential Comms/Compute
+Grid : Message : 444.808135 s : * SINGLE precision 
+Grid : Message : 444.808137 s : ==================================================================================
+Grid : Message : 445.891433 s : Deo mflop/s =   374905.5 (14990.7) 86167.8-917286.6
+Grid : Message : 445.891463 s : Deo mflop/s per rank   5857.9
+Grid : Message : 445.891467 s : Deo mflop/s per node   23431.6
+Grid : Message : 445.891470 s : ==================================================================================
+Grid : Message : 445.891473 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 445.891475 s : * Using Overlapped Comms/Compute
+Grid : Message : 445.891477 s : * SINGLE precision 
+Grid : Message : 445.891479 s : ==================================================================================
+Grid : Message : 446.912998 s : Deo mflop/s =   380481.3 (11574.2) 118079.3-861189.8
+Grid : Message : 446.913012 s : Deo mflop/s per rank   5945.0
+Grid : Message : 446.913015 s : Deo mflop/s per node   23780.1
+Grid : Message : 446.913018 s : ==================================================================================
+Grid : Message : 446.913020 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 446.913022 s : * Using sequential Comms/Compute
+Grid : Message : 446.913024 s : * SINGLE precision 
+Grid : Message : 446.913026 s : ==================================================================================
+Grid : Message : 448.145750 s : Deo mflop/s =   314413.6 (4034.9) 154339.5-484968.5
+Grid : Message : 448.145769 s : Deo mflop/s per rank   4912.7
+Grid : Message : 448.145772 s : Deo mflop/s per node   19650.8
+Grid : Message : 448.145775 s : ==================================================================================
+Grid : Message : 448.145777 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 448.145779 s : * Using Overlapped Comms/Compute
+Grid : Message : 448.145781 s : * SINGLE precision 
+Grid : Message : 448.145783 s : ==================================================================================
+Grid : Message : 449.506327 s : Deo mflop/s =   290987.9 (4316.5) 100360.4-441853.9
+Grid : Message : 449.506342 s : Deo mflop/s per rank   4546.7
+Grid : Message : 449.506345 s : Deo mflop/s per node   18186.7
+Grid : Message : 449.506348 s : ==================================================================================
+Grid : Message : 449.506350 s : 12^4  Deo Best  mflop/s        =   380481.3 ; 23780.1 per node 
+Grid : Message : 449.506354 s : 12^4  Deo Worst mflop/s        =   290987.9 ; 18186.7 per node 
+Grid : Message : 449.506357 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 449.506359 s : 23431.6 ; 23780.1 ; 19650.8 ; 18186.7 ; 
+Grid : Message : 449.506364 s : ==================================================================================
+Grid : Message : 449.521033 s : ==================================================================================
+Grid : Message : 449.521045 s : Benchmark ImprovedStaggered on 16^4 local volume 
+Grid : Message : 449.521048 s : * Global volume  : 32 32 32 128 
+Grid : Message : 449.521058 s : * ranks          : 64
+Grid : Message : 449.521060 s : * nodes          : 16
+Grid : Message : 449.521062 s : * ranks/node     : 4
+Grid : Message : 449.521064 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 449.521068 s : * Using 1 threads
+Grid : Message : 449.521071 s : ==================================================================================
+Grid : Message : 450.349535 s : Initialised RNGs
+Grid : Message : 451.266930 s : ==================================================================================
+Grid : Message : 451.266961 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 451.266964 s : * Using sequential Comms/Compute
+Grid : Message : 451.266966 s : * SINGLE precision 
+Grid : Message : 451.266968 s : ==================================================================================
+Grid : Message : 452.564237 s : Deo mflop/s =   989218.6 (27592.7) 223857.7-1778931.3
+Grid : Message : 452.564272 s : Deo mflop/s per rank   15456.5
+Grid : Message : 452.564276 s : Deo mflop/s per node   61826.2
+Grid : Message : 452.564279 s : ==================================================================================
+Grid : Message : 452.564282 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 452.564284 s : * Using Overlapped Comms/Compute
+Grid : Message : 452.564287 s : * SINGLE precision 
+Grid : Message : 452.564289 s : ==================================================================================
+Grid : Message : 453.809353 s : Deo mflop/s =   985204.0 (22849.3) 288654.4-1974803.8
+Grid : Message : 453.809367 s : Deo mflop/s per rank   15393.8
+Grid : Message : 453.809370 s : Deo mflop/s per node   61575.2
+Grid : Message : 453.809373 s : ==================================================================================
+Grid : Message : 453.809375 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 453.809377 s : * Using sequential Comms/Compute
+Grid : Message : 453.809379 s : * SINGLE precision 
+Grid : Message : 453.809381 s : ==================================================================================
+Grid : Message : 455.234721 s : Deo mflop/s =   859023.4 (11729.0) 334726.5-1183909.5
+Grid : Message : 455.234736 s : Deo mflop/s per rank   13422.2
+Grid : Message : 455.234739 s : Deo mflop/s per node   53689.0
+Grid : Message : 455.234742 s : ==================================================================================
+Grid : Message : 455.234744 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 455.234746 s : * Using Overlapped Comms/Compute
+Grid : Message : 455.234748 s : * SINGLE precision 
+Grid : Message : 455.234750 s : ==================================================================================
+Grid : Message : 456.727032 s : Deo mflop/s =   821037.6 (9650.7) 304798.5-1092922.3
+Grid : Message : 456.727048 s : Deo mflop/s per rank   12828.7
+Grid : Message : 456.727051 s : Deo mflop/s per node   51314.8
+Grid : Message : 456.727054 s : ==================================================================================
+Grid : Message : 456.727056 s : 16^4  Deo Best  mflop/s        =   989218.6 ; 61826.2 per node 
+Grid : Message : 456.727060 s : 16^4  Deo Worst mflop/s        =   821037.6 ; 51314.8 per node 
+Grid : Message : 456.727064 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 456.727066 s : 61826.2 ; 61575.2 ; 53689.0 ; 51314.8 ; 
+Grid : Message : 456.727071 s : ==================================================================================
+Grid : Message : 456.742081 s : ==================================================================================
+Grid : Message : 456.742095 s : Benchmark ImprovedStaggered on 24^4 local volume 
+Grid : Message : 456.742098 s : * Global volume  : 48 48 48 192 
+Grid : Message : 456.742109 s : * ranks          : 64
+Grid : Message : 456.742112 s : * nodes          : 16
+Grid : Message : 456.742115 s : * ranks/node     : 4
+Grid : Message : 456.742117 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 456.742121 s : * Using 1 threads
+Grid : Message : 456.742124 s : ==================================================================================
+Grid : Message : 460.940812 s : Initialised RNGs
+Grid : Message : 465.859930 s : ==================================================================================
+Grid : Message : 465.859961 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 465.859964 s : * Using sequential Comms/Compute
+Grid : Message : 465.859966 s : * SINGLE precision 
+Grid : Message : 465.859968 s : ==================================================================================
+Grid : Message : 467.161892 s : Deo mflop/s =   5066518.5 (135053.2) 1075763.9-6376776.5
+Grid : Message : 467.161926 s : Deo mflop/s per rank   79164.4
+Grid : Message : 467.161930 s : Deo mflop/s per node   316657.4
+Grid : Message : 467.161933 s : ==================================================================================
+Grid : Message : 467.161936 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 467.161938 s : * Using Overlapped Comms/Compute
+Grid : Message : 467.161941 s : * SINGLE precision 
+Grid : Message : 467.161944 s : ==================================================================================
+Grid : Message : 468.415653 s : Deo mflop/s =   4956532.5 (42473.3) 1743357.1-6002412.2
+Grid : Message : 468.415671 s : Deo mflop/s per rank   77445.8
+Grid : Message : 468.415675 s : Deo mflop/s per node   309783.3
+Grid : Message : 468.415678 s : ==================================================================================
+Grid : Message : 468.415680 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 468.415682 s : * Using sequential Comms/Compute
+Grid : Message : 468.415684 s : * SINGLE precision 
+Grid : Message : 468.415686 s : ==================================================================================
+Grid : Message : 469.689880 s : Deo mflop/s =   4868496.8 (77078.3) 1530618.9-6271592.5
+Grid : Message : 469.689894 s : Deo mflop/s per rank   76070.3
+Grid : Message : 469.689897 s : Deo mflop/s per node   304281.0
+Grid : Message : 469.689900 s : ==================================================================================
+Grid : Message : 469.689902 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 469.689904 s : * Using Overlapped Comms/Compute
+Grid : Message : 469.689906 s : * SINGLE precision 
+Grid : Message : 469.689908 s : ==================================================================================
+Grid : Message : 471.189628 s : Deo mflop/s =   4135196.5 (27483.3) 2303462.6-5046407.9
+Grid : Message : 471.189646 s : Deo mflop/s per rank   64612.4
+Grid : Message : 471.189650 s : Deo mflop/s per node   258449.8
+Grid : Message : 471.189656 s : ==================================================================================
+Grid : Message : 471.189659 s : 24^4  Deo Best  mflop/s        =   5066518.5 ; 316657.4 per node 
+Grid : Message : 471.189663 s : 24^4  Deo Worst mflop/s        =   4135196.5 ; 258449.8 per node 
+Grid : Message : 471.189667 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 471.189669 s : 316657.4 ; 309783.3 ; 304281.0 ; 258449.8 ; 
+Grid : Message : 471.189674 s : ==================================================================================
+Grid : Message : 471.244373 s : ==================================================================================
+Grid : Message : 471.244405 s : Benchmark ImprovedStaggered on 32^4 local volume 
+Grid : Message : 471.244409 s : * Global volume  : 64 64 64 256 
+Grid : Message : 471.244421 s : * ranks          : 64
+Grid : Message : 471.244424 s : * nodes          : 16
+Grid : Message : 471.244426 s : * ranks/node     : 4
+Grid : Message : 471.244429 s : * ranks geom     : 2 2 2 8 
+Grid : Message : 471.244433 s : * Using 1 threads
+Grid : Message : 471.244437 s : ==================================================================================
+Grid : Message : 484.486277 s : Initialised RNGs
+Grid : Message : 499.832450 s : ==================================================================================
+Grid : Message : 499.832481 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 499.832484 s : * Using sequential Comms/Compute
+Grid : Message : 499.832487 s : * SINGLE precision 
+Grid : Message : 499.832489 s : ==================================================================================
+Grid : Message : 502.132075 s : Deo mflop/s =   9172618.8 (106308.3) 3660483.5-10167472.0
+Grid : Message : 502.132109 s : Deo mflop/s per rank   143322.2
+Grid : Message : 502.132113 s : Deo mflop/s per node   573288.7
+Grid : Message : 502.132116 s : ==================================================================================
+Grid : Message : 502.132118 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 502.132120 s : * Using Overlapped Comms/Compute
+Grid : Message : 502.132123 s : * SINGLE precision 
+Grid : Message : 502.132126 s : ==================================================================================
+Grid : Message : 504.612494 s : Deo mflop/s =   7909330.8 (10069.3) 6976302.4-8328650.4
+Grid : Message : 504.612510 s : Deo mflop/s per rank   123583.3
+Grid : Message : 504.612514 s : Deo mflop/s per node   494333.2
+Grid : Message : 504.612517 s : ==================================================================================
+Grid : Message : 504.612519 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 504.612521 s : * Using sequential Comms/Compute
+Grid : Message : 504.612523 s : * SINGLE precision 
+Grid : Message : 504.612525 s : ==================================================================================
+Grid : Message : 506.859539 s : Deo mflop/s =   8770363.7 (54505.2) 4049429.1-9639854.4
+Grid : Message : 506.859554 s : Deo mflop/s per rank   137036.9
+Grid : Message : 506.859557 s : Deo mflop/s per node   548147.7
+Grid : Message : 506.859560 s : ==================================================================================
+Grid : Message : 506.859562 s : * Using GENERIC Nc StaggeredKernels
+Grid : Message : 506.859564 s : * Using Overlapped Comms/Compute
+Grid : Message : 506.859566 s : * SINGLE precision 
+Grid : Message : 506.859568 s : ==================================================================================
+Grid : Message : 509.671203 s : Deo mflop/s =   6975791.2 (29306.1) 3711716.1-7629638.7
+Grid : Message : 509.671221 s : Deo mflop/s per rank   108996.7
+Grid : Message : 509.671225 s : Deo mflop/s per node   435986.9
+Grid : Message : 509.671228 s : ==================================================================================
+Grid : Message : 509.671230 s : 32^4  Deo Best  mflop/s        =   9172618.8 ; 573288.7 per node 
+Grid : Message : 509.671234 s : 32^4  Deo Worst mflop/s        =   6975791.2 ; 435986.9 per node 
+Grid : Message : 509.671238 s : G/S/C ; G/O/C ; G/S/S ; G/O/S 
+Grid : Message : 509.671240 s : 573288.7 ; 494333.2 ; 548147.7 ; 435986.9 ; 
+Grid : Message : 509.671245 s : ==================================================================================
+Grid : Message : 509.818987 s : ==================================================================================
+Grid : Message : 509.819016 s :  Summary table Ls=12
+Grid : Message : 509.819019 s : ==================================================================================
+Grid : Message : 509.819021 s : L 		 Wilson 		 DWF4 		t Staggered
+Grid : Message : 509.819023 s : 8 		 166838.8 		 3102077.3 		 63882.4
+Grid : Message : 509.819045 s : 12 		 1236991.4 		 17771117.0 		 380481.3
+Grid : Message : 509.819051 s : 16 		 3653139.3 		 33056162.8 		 989218.6
+Grid : Message : 509.819055 s : 24 		 25662693.6 		 65518897.7 		 5066518.5
+Grid : Message : 509.819061 s : 32 		 38146227.4 		 92301746.7 		 9172618.8
+Grid : Message : 509.819070 s : ==================================================================================
+Grid : Message : 509.819073 s : ==================================================================================
+Grid : Message : 509.819077 s :  Memory benchmark 
+Grid : Message : 509.819083 s : ==================================================================================
+Grid : Message : 509.819109 s : ==================================================================================
+Grid : Message : 509.819114 s : = Benchmarking a*x + y bandwidth
+Grid : Message : 509.819117 s : ==================================================================================
+Grid : Message : 509.819120 s :   L  		bytes			GB/s		Gflop/s		 seconds		GB/s / node
+Grid : Message : 509.819124 s : ----------------------------------------------------------
+Grid : Message : 516.745594 s : 8		50331648.000   		1862.143		155.179		6.919		116.384
+Grid : Message : 517.578413 s : 16		805306368.000   		25934.592		2161.216		0.497		1620.912
+Grid : Message : 517.965157 s : 24		4076863488.000   		51955.302		4329.608		0.248		3247.206
+Grid : Message : 518.293565 s : 32		12884901888.000   		63814.443		5317.870		0.202		3988.403
+Grid : Message : 518.294318 s : ==================================================================================
+Grid : Message : 518.294324 s :  Memory benchmark 
+Grid : Message : 518.294327 s : ==================================================================================
+Grid : Message : 518.294330 s : ==================================================================================
+Grid : Message : 518.294332 s : = Benchmarking z = y*x SU(4) bandwidth
+Grid : Message : 518.294334 s : ==================================================================================
+Grid : Message : 518.294336 s :   L  		bytes			GB/s		Gflop/s		 seconds		GB/s / node
+Grid : Message : 518.294339 s : ----------------------------------------------------------
+Grid : Message : 525.513234 s : 8		100663296.000   		3572.478		4465.597		7.213		223.280
+Grid : Message : 526.428951 s : 16		1610612736.000   		44237.804		55297.255		0.583		2764.863
+Grid : Message : 527.114880 s : 24		8153726976.000   		61398.108		76747.634		0.420		3837.382
+Grid : Message : 528.181005 s : 32		25769803776.000   		66169.566		82711.958		0.389		4135.598
+Grid : Message : 528.181833 s : ==================================================================================
+Grid : Message : 528.181840 s :  Communications benchmark 
+Grid : Message : 528.181843 s : ==================================================================================
+Grid : Message : 528.181852 s : ====================================================================================================
+Grid : Message : 528.181854 s : = Benchmarking threaded STENCIL halo exchange in 4 dimensions
+Grid : Message : 528.181857 s : ====================================================================================================
+Grid : Message : 528.181860 s :  L  	 Ls  	      bytesMB/s uni (err/min/max)		MB/s bidi (err/min/max)
+Grid : Message : 528.600197 s :   16	12	    471859236674.1  2869.0 2225.3 47874.1		73348.2  5738.0 4450.6 95748.2
+Grid : Message : 529.803843 s :   24	12	   1592524842385.9  897.5 8199.9 47273.5		84771.9  1794.9 16399.8 94546.9
+Grid : Message : 532.798562 s :   32	12	   3774873640363.9  543.2 12730.4 44640.0		80727.8  1086.3 25460.7 89280.1
+Grid : Message : 532.798608 s : ==================================================================================
+Grid : Message : 532.798612 s :  Per Node Summary table Ls=12
+Grid : Message : 532.798615 s : ==================================================================================
+Grid : Message : 532.798619 s :  L 		 Wilson		 DWF4  
+Grid : Message : 532.798622 s : 8 		 10427.4 	 193879.8
+Grid : Message : 532.798626 s : 12 		 77312.0 	 1110694.8
+Grid : Message : 532.798630 s : 16 		 228321.2 	 2066010.2
+Grid : Message : 532.798685 s : 24 		 1603918.3 	 4094931.1
+Grid : Message : 532.798689 s : 32 		 2384139.2 	 5768859.2
+Grid : Message : 532.798694 s : ==================================================================================
+Grid : Message : 532.798698 s : ==================================================================================
+Grid : Message : 532.798701 s :  Comparison point     result: 4931895.1 Mflop/s per node
+Grid : Message : 532.798706 s :  Comparison point is 0.5*(5768859.2+4094931.1) 
+Grid : Message : 532.798712 s : ==================================================================================
