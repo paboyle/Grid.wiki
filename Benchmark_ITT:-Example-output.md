@@ -115,6 +115,8 @@ CXXFLAGS="--cudart shared"
 ```
 addresses the issue with UCX. UCX intercepts CUDA calls at runtime to track memory regions, but only with dynamic linking. We have not been able to verify this due to machine availability. This page will be updated when we are able to check this solution.
 
+_**18 Nov: Update!!! Confirmed this works on Booster at Juelich **_
+
 ### Option 2) (short term hack, non-ideal, and not for acceptance)
 
 A work around can be enabled using release DiRAC-ITT-2020-UCX-WORKAROUND, and the current "master" branch at time of writing.
